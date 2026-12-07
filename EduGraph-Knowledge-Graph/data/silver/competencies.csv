@@ -1,0 +1,41 @@
+id,label,type
+COMPETENCY-001,Компетентність · Аналітика даних 1,Competency
+COMPETENCY-002,Компетентність · Комп’ютерні мережі 1,Competency
+COMPETENCY-003,Компетентність · Інженерія ПЗ 1,Competency
+COMPETENCY-004,Компетентність · Кібербезпека 1,Competency
+COMPETENCY-005,Компетентність · Робототехніка 1,Competency
+COMPETENCY-006,Компетентність · Аналітика даних 2,Competency
+COMPETENCY-007,Компетентність · Комп’ютерні мережі 2,Competency
+COMPETENCY-008,Компетентність · Інженерія ПЗ 2,Competency
+COMPETENCY-009,Компетентність · Кібербезпека 2,Competency
+COMPETENCY-010,Компетентність · Робототехніка 2,Competency
+COMPETENCY-011,Компетентність · Аналітика даних 3,Competency
+COMPETENCY-012,Компетентність · Комп’ютерні мережі 3,Competency
+COMPETENCY-013,Компетентність · Інженерія ПЗ 3,Competency
+COMPETENCY-014,Компетентність · Кібербезпека 3,Competency
+COMPETENCY-015,Компетентність · Робототехніка 3,Competency
+COMPETENCY-016,Компетентність · Аналітика даних 4,Competency
+COMPETENCY-017,Компетентність · Комп’ютерні мережі 4,Competency
+COMPETENCY-018,Компетентність · Інженерія ПЗ 4,Competency
+COMPETENCY-019,Компетентність · Кібербезпека 4,Competency
+COMPETENCY-020,Компетентність · Робототехніка 4,Competency
+COMPETENCY-021,Компетентність · Аналітика даних 5,Competency
+COMPETENCY-022,Компетентність · Комп’ютерні мережі 5,Competency
+COMPETENCY-023,Компетентність · Інженерія ПЗ 5,Competency
+COMPETENCY-024,Компетентність · Кібербезпека 5,Competency
+COMPETENCY-025,Компетентність · Робототехніка 5,Competency
+COMPETENCY-026,Компетентність · Аналітика даних 6,Competency
+COMPETENCY-027,Компетентність · Комп’ютерні мережі 6,Competency
+COMPETENCY-028,Компетентність · Інженерія ПЗ 6,Competency
+COMPETENCY-029,Компетентність · Кібербезпека 6,Competency
+COMPETENCY-030,Компетентність · Робототехніка 6,Competency
+COMPETENCY-031,Компетентність · Аналітика даних 7,Competency
+COMPETENCY-032,Компетентність · Комп’ютерні мережі 7,Competency
+COMPETENCY-033,Компетентність · Інженерія ПЗ 7,Competency
+COMPETENCY-034,Компетентність · Кібербезпека 7,Competency
+COMPETENCY-035,Компетентність · Робототехніка 7,Competency
+COMPETENCY-036,Компетентність · Аналітика даних 8,Competency
+COMPETENCY-037,Компетентність · Комп’ютерні мережі 8,Competency
+COMPETENCY-038,Компетентність · Інженерія ПЗ 8,Competency
+COMPETENCY-039,Компетентність · Кібербезпека 8,Competency
+COMPETENCY-040,Компетентність · Робототехніка 8,Competency

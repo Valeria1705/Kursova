@@ -1,0 +1,47 @@
+# Студенти освітньої програми
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT ?student WHERE { ?student edu:belongsToGroup/edu:followsProgram edu:EDUCATIONALPROGRAM-001 } LIMIT 50
+
+# Компетентності дисципліни
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT ?course WHERE { ?course edu:hasCompetency edu:COMPETENCY-001 }
+
+# Викладачі кафедри
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT ?teacher WHERE { ?teacher edu:belongsToDepartment edu:DEPARTMENT-001 }
+
+# Необхідні навички
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT ?course ?skill WHERE { ?course edu:requiresSkill ?skill } LIMIT 30
+
+# Передумови
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT ?course ?prior WHERE { ?course edu:hasPrerequisite+ ?prior } LIMIT 40
+
+# Ресурси для студента
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT DISTINCT ?resource WHERE { edu:STUDENT-001 edu:enrolledIn/edu:usesResource ?resource }
+
+# Спільні компетентності
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT DISTINCT ?other WHERE { edu:STUDENT-001 edu:enrolledIn/edu:hasCompetency ?c . ?other edu:enrolledIn/edu:hasCompetency ?c FILTER (?other != edu:STUDENT-001) } LIMIT 25
+
+# Популярність дисциплін
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT ?course (COUNT(?s) AS ?count) WHERE { ?s edu:enrolledIn ?course } GROUP BY ?course ORDER BY DESC(?count) LIMIT 10
+
+# Роботи студентів
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT ?student ?project WHERE { ?student edu:completesProject ?project } LIMIT 25
+
+# Дисципліни програми
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT ?program ?course WHERE { ?program edu:includesCourse ?course } LIMIT 25
+
+# Особи після виведення
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT (COUNT(?p) AS ?count) WHERE { ?p a edu:Person }
+
+# Зацікавлення студента
+PREFIX edu: <https://edugraph.example/edu/>
+SELECT ?course WHERE { edu:STUDENT-001 edu:interestedIn ?course }

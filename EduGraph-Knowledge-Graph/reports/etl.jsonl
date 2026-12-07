@@ -1,0 +1,8 @@
+{"time": "2026-12-05T23:19:17.720979+00:00", "quality": {"raw": 3798, "duplicates": 13, "missing": 12, "invalid": 1, "normalized": 12}, "asserted": 5079, "inferred": 3753, "seconds": 3.999}
+{"time": "2026-12-05T23:25:23.867093+00:00", "quality": {"raw": 3798, "duplicates": 13, "missing": 12, "invalid": 1, "normalized": 12}, "asserted": 5079, "inferred": 3753, "seconds": 2.836}
+{"time": "2026-12-05T23:35:28.207812+00:00", "quality": {"raw": 3798, "duplicates": 13, "missing": 12, "invalid": 1, "normalized": 12}, "asserted": 5079, "inferred": 3753, "seconds": 3.305}
+{"time": "2026-12-05T23:35:31.382628+00:00", "quality": {"raw": 3798, "duplicates": 13, "missing": 12, "invalid": 1, "normalized": 12}, "asserted": 5079, "inferred": 3753, "seconds": 3.162}
+{"time": "2026-12-05T23:36:29.292932+00:00", "quality": {"raw": 3798, "duplicates": 13, "missing": 12, "invalid": 1, "normalized": 12}, "asserted": 5079, "inferred": 3753, "seconds": 3.164}
+{"time": "2026-12-05T23:36:32.277473+00:00", "quality": {"raw": 3798, "duplicates": 13, "missing": 12, "invalid": 1, "normalized": 12}, "asserted": 5079, "inferred": 3753, "seconds": 2.969}
+{"time": "2026-12-05T23:36:56.346110+00:00", "quality": {"raw": 3798, "duplicates": 13, "missing": 12, "invalid": 1, "normalized": 12}, "asserted": 5079, "inferred": 3753, "seconds": 3.152}
+{"time": "2026-12-05T23:36:59.435519+00:00", "quality": {"raw": 3798, "duplicates": 13, "missing": 12, "invalid": 1, "normalized": 12}, "asserted": 5079, "inferred": 3753, "seconds": 3.076}

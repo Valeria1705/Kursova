@@ -1,0 +1,5717 @@
+@prefix edu: <https://edugraph.example/edu/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+edu:ASSESSMENT-001 a edu:Assessment ;
+    rdfs:label "Оцінювання 001"@uk ;
+    edu:assesses edu:COURSE-001 ;
+    edu:identifier "ASSESSMENT-001"^^xsd:string .
+
+edu:ASSESSMENT-002 a edu:Assessment ;
+    rdfs:label "Оцінювання 002"@uk ;
+    edu:assesses edu:COURSE-002 ;
+    edu:identifier "ASSESSMENT-002"^^xsd:string .
+
+edu:ASSESSMENT-003 a edu:Assessment ;
+    rdfs:label "Оцінювання 003"@uk ;
+    edu:assesses edu:COURSE-003 ;
+    edu:identifier "ASSESSMENT-003"^^xsd:string .
+
+edu:ASSESSMENT-004 a edu:Assessment ;
+    rdfs:label "Оцінювання 004"@uk ;
+    edu:assesses edu:COURSE-004 ;
+    edu:identifier "ASSESSMENT-004"^^xsd:string .
+
+edu:ASSESSMENT-005 a edu:Assessment ;
+    rdfs:label "Оцінювання 005"@uk ;
+    edu:assesses edu:COURSE-005 ;
+    edu:identifier "ASSESSMENT-005"^^xsd:string .
+
+edu:ASSESSMENT-006 a edu:Assessment ;
+    rdfs:label "Оцінювання 006"@uk ;
+    edu:assesses edu:COURSE-006 ;
+    edu:identifier "ASSESSMENT-006"^^xsd:string .
+
+edu:ASSESSMENT-007 a edu:Assessment ;
+    rdfs:label "Оцінювання 007"@uk ;
+    edu:assesses edu:COURSE-007 ;
+    edu:identifier "ASSESSMENT-007"^^xsd:string .
+
+edu:ASSESSMENT-008 a edu:Assessment ;
+    rdfs:label "Оцінювання 008"@uk ;
+    edu:assesses edu:COURSE-008 ;
+    edu:identifier "ASSESSMENT-008"^^xsd:string .
+
+edu:ASSESSMENT-009 a edu:Assessment ;
+    rdfs:label "Оцінювання 009"@uk ;
+    edu:assesses edu:COURSE-009 ;
+    edu:identifier "ASSESSMENT-009"^^xsd:string .
+
+edu:ASSESSMENT-010 a edu:Assessment ;
+    rdfs:label "Оцінювання 010"@uk ;
+    edu:assesses edu:COURSE-010 ;
+    edu:identifier "ASSESSMENT-010"^^xsd:string .
+
+edu:ASSESSMENT-011 a edu:Assessment ;
+    rdfs:label "Оцінювання 011"@uk ;
+    edu:assesses edu:COURSE-011 ;
+    edu:identifier "ASSESSMENT-011"^^xsd:string .
+
+edu:ASSESSMENT-012 a edu:Assessment ;
+    rdfs:label "Оцінювання 012"@uk ;
+    edu:assesses edu:COURSE-012 ;
+    edu:identifier "ASSESSMENT-012"^^xsd:string .
+
+edu:ASSESSMENT-013 a edu:Assessment ;
+    rdfs:label "Оцінювання 013"@uk ;
+    edu:assesses edu:COURSE-013 ;
+    edu:identifier "ASSESSMENT-013"^^xsd:string .
+
+edu:ASSESSMENT-014 a edu:Assessment ;
+    rdfs:label "Оцінювання 014"@uk ;
+    edu:assesses edu:COURSE-014 ;
+    edu:identifier "ASSESSMENT-014"^^xsd:string .
+
+edu:ASSESSMENT-015 a edu:Assessment ;
+    rdfs:label "Оцінювання 015"@uk ;
+    edu:assesses edu:COURSE-015 ;
+    edu:identifier "ASSESSMENT-015"^^xsd:string .
+
+edu:ASSESSMENT-016 a edu:Assessment ;
+    rdfs:label "Оцінювання 016"@uk ;
+    edu:assesses edu:COURSE-016 ;
+    edu:identifier "ASSESSMENT-016"^^xsd:string .
+
+edu:ASSESSMENT-017 a edu:Assessment ;
+    rdfs:label "Оцінювання 017"@uk ;
+    edu:assesses edu:COURSE-017 ;
+    edu:identifier "ASSESSMENT-017"^^xsd:string .
+
+edu:ASSESSMENT-018 a edu:Assessment ;
+    rdfs:label "Оцінювання 018"@uk ;
+    edu:assesses edu:COURSE-018 ;
+    edu:identifier "ASSESSMENT-018"^^xsd:string .
+
+edu:ASSESSMENT-019 a edu:Assessment ;
+    rdfs:label "Оцінювання 019"@uk ;
+    edu:assesses edu:COURSE-019 ;
+    edu:identifier "ASSESSMENT-019"^^xsd:string .
+
+edu:ASSESSMENT-020 a edu:Assessment ;
+    rdfs:label "Оцінювання 020"@uk ;
+    edu:assesses edu:COURSE-020 ;
+    edu:identifier "ASSESSMENT-020"^^xsd:string .
+
+edu:ASSESSMENT-021 a edu:Assessment ;
+    rdfs:label "Оцінювання 021"@uk ;
+    edu:assesses edu:COURSE-021 ;
+    edu:identifier "ASSESSMENT-021"^^xsd:string .
+
+edu:ASSESSMENT-022 a edu:Assessment ;
+    rdfs:label "Оцінювання 022"@uk ;
+    edu:assesses edu:COURSE-022 ;
+    edu:identifier "ASSESSMENT-022"^^xsd:string .
+
+edu:ASSESSMENT-023 a edu:Assessment ;
+    rdfs:label "Оцінювання 023"@uk ;
+    edu:assesses edu:COURSE-023 ;
+    edu:identifier "ASSESSMENT-023"^^xsd:string .
+
+edu:ASSESSMENT-024 a edu:Assessment ;
+    rdfs:label "Оцінювання 024"@uk ;
+    edu:assesses edu:COURSE-024 ;
+    edu:identifier "ASSESSMENT-024"^^xsd:string .
+
+edu:ASSESSMENT-025 a edu:Assessment ;
+    rdfs:label "Оцінювання 025"@uk ;
+    edu:assesses edu:COURSE-025 ;
+    edu:identifier "ASSESSMENT-025"^^xsd:string .
+
+edu:ASSESSMENT-026 a edu:Assessment ;
+    rdfs:label "Оцінювання 026"@uk ;
+    edu:assesses edu:COURSE-026 ;
+    edu:identifier "ASSESSMENT-026"^^xsd:string .
+
+edu:ASSESSMENT-027 a edu:Assessment ;
+    rdfs:label "Оцінювання 027"@uk ;
+    edu:assesses edu:COURSE-027 ;
+    edu:identifier "ASSESSMENT-027"^^xsd:string .
+
+edu:ASSESSMENT-028 a edu:Assessment ;
+    rdfs:label "Оцінювання 028"@uk ;
+    edu:assesses edu:COURSE-028 ;
+    edu:identifier "ASSESSMENT-028"^^xsd:string .
+
+edu:ASSESSMENT-029 a edu:Assessment ;
+    rdfs:label "Оцінювання 029"@uk ;
+    edu:assesses edu:COURSE-029 ;
+    edu:identifier "ASSESSMENT-029"^^xsd:string .
+
+edu:ASSESSMENT-030 a edu:Assessment ;
+    rdfs:label "Оцінювання 030"@uk ;
+    edu:assesses edu:COURSE-030 ;
+    edu:identifier "ASSESSMENT-030"^^xsd:string .
+
+edu:ASSESSMENT-031 a edu:Assessment ;
+    rdfs:label "Оцінювання 031"@uk ;
+    edu:assesses edu:COURSE-031 ;
+    edu:identifier "ASSESSMENT-031"^^xsd:string .
+
+edu:ASSESSMENT-032 a edu:Assessment ;
+    rdfs:label "Оцінювання 032"@uk ;
+    edu:assesses edu:COURSE-032 ;
+    edu:identifier "ASSESSMENT-032"^^xsd:string .
+
+edu:ASSESSMENT-033 a edu:Assessment ;
+    rdfs:label "Оцінювання 033"@uk ;
+    edu:assesses edu:COURSE-033 ;
+    edu:identifier "ASSESSMENT-033"^^xsd:string .
+
+edu:ASSESSMENT-034 a edu:Assessment ;
+    rdfs:label "Оцінювання 034"@uk ;
+    edu:assesses edu:COURSE-034 ;
+    edu:identifier "ASSESSMENT-034"^^xsd:string .
+
+edu:ASSESSMENT-035 a edu:Assessment ;
+    rdfs:label "Оцінювання 035"@uk ;
+    edu:assesses edu:COURSE-035 ;
+    edu:identifier "ASSESSMENT-035"^^xsd:string .
+
+edu:ASSESSMENT-036 a edu:Assessment ;
+    rdfs:label "Оцінювання 036"@uk ;
+    edu:assesses edu:COURSE-036 ;
+    edu:identifier "ASSESSMENT-036"^^xsd:string .
+
+edu:ASSESSMENT-037 a edu:Assessment ;
+    rdfs:label "Оцінювання 037"@uk ;
+    edu:assesses edu:COURSE-037 ;
+    edu:identifier "ASSESSMENT-037"^^xsd:string .
+
+edu:ASSESSMENT-038 a edu:Assessment ;
+    rdfs:label "Оцінювання 038"@uk ;
+    edu:assesses edu:COURSE-038 ;
+    edu:identifier "ASSESSMENT-038"^^xsd:string .
+
+edu:ASSESSMENT-039 a edu:Assessment ;
+    rdfs:label "Оцінювання 039"@uk ;
+    edu:assesses edu:COURSE-039 ;
+    edu:identifier "ASSESSMENT-039"^^xsd:string .
+
+edu:ASSESSMENT-040 a edu:Assessment ;
+    rdfs:label "Оцінювання 040"@uk ;
+    edu:assesses edu:COURSE-040 ;
+    edu:identifier "ASSESSMENT-040"^^xsd:string .
+
+edu:STUDENT-001 a edu:Student ;
+    rdfs:label "Студент 001"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-001 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-024,
+        edu:COURSE-026,
+        edu:COURSE-031 ;
+    edu:identifier "STUDENT-001"^^xsd:string ;
+    edu:interestedIn edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-023,
+        edu:COURSE-037 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-002 a edu:Student ;
+    rdfs:label "Студент 002"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-002 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-013,
+        edu:COURSE-017,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-002"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-008,
+        edu:COURSE-015,
+        edu:COURSE-031 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-003 a edu:Student ;
+    rdfs:label "Студент 003"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-003 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-010,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-003"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-019,
+        edu:COURSE-025,
+        edu:COURSE-034 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-004 a edu:Student ;
+    rdfs:label "Студент 004"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-004 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-024,
+        edu:COURSE-029,
+        edu:COURSE-030,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-004"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-020,
+        edu:COURSE-022,
+        edu:COURSE-031 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-005 a edu:Student ;
+    rdfs:label "Студент 005"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-005 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-025,
+        edu:COURSE-035,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-005"^^xsd:string ;
+    edu:interestedIn edu:COURSE-011,
+        edu:COURSE-012,
+        edu:COURSE-014,
+        edu:COURSE-026 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-006 a edu:Student ;
+    rdfs:label "Студент 006"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-006 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-005,
+        edu:COURSE-006,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-031 ;
+    edu:identifier "STUDENT-006"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-008,
+        edu:COURSE-014,
+        edu:COURSE-018 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-007 a edu:Student ;
+    rdfs:label "Студент 007"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-007 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-017,
+        edu:COURSE-019,
+        edu:COURSE-022,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-007"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-004,
+        edu:COURSE-006,
+        edu:COURSE-020 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-008 a edu:Student ;
+    rdfs:label "Студент 008"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-008 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-003,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-008"^^xsd:string ;
+    edu:interestedIn edu:COURSE-009,
+        edu:COURSE-015,
+        edu:COURSE-020,
+        edu:COURSE-027 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-009 a edu:Student ;
+    rdfs:label "Студент 009"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-009 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-011,
+        edu:COURSE-012,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-031 ;
+    edu:identifier "STUDENT-009"^^xsd:string ;
+    edu:interestedIn edu:COURSE-019,
+        edu:COURSE-028,
+        edu:COURSE-030,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-010 a edu:Student ;
+    rdfs:label "Студент 010"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-010 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-017,
+        edu:COURSE-020,
+        edu:COURSE-022,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-010"^^xsd:string ;
+    edu:interestedIn edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-018,
+        edu:COURSE-031 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-011 a edu:Student ;
+    rdfs:label "Студент 011"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-011 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-011"^^xsd:string ;
+    edu:interestedIn edu:COURSE-012,
+        edu:COURSE-024,
+        edu:COURSE-029,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-012 a edu:Student ;
+    rdfs:label "Студент 012"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-012 ;
+    edu:enrolledIn edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-019,
+        edu:COURSE-026,
+        edu:COURSE-029,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-012"^^xsd:string ;
+    edu:interestedIn edu:COURSE-016,
+        edu:COURSE-025,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-013 a edu:Student ;
+    rdfs:label "Студент 013"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-013 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-013,
+        edu:COURSE-020,
+        edu:COURSE-025,
+        edu:COURSE-035 ;
+    edu:identifier "STUDENT-013"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-007,
+        edu:COURSE-008,
+        edu:COURSE-009 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-014 a edu:Student ;
+    rdfs:label "Студент 014"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-014 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-013,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-014"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-022 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-015 a edu:Student ;
+    rdfs:label "Студент 015"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-015 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-016,
+        edu:COURSE-017,
+        edu:COURSE-027,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-015"^^xsd:string ;
+    edu:interestedIn edu:COURSE-018,
+        edu:COURSE-021,
+        edu:COURSE-024,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-016 a edu:Student ;
+    rdfs:label "Студент 016"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-016 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-012,
+        edu:COURSE-013,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-016"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-017 a edu:Student ;
+    rdfs:label "Студент 017"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-017 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-029 ;
+    edu:identifier "STUDENT-017"^^xsd:string ;
+    edu:interestedIn edu:COURSE-009,
+        edu:COURSE-017,
+        edu:COURSE-028,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-018 a edu:Student ;
+    rdfs:label "Студент 018"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-018 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-019,
+        edu:COURSE-022,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-018"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-030,
+        edu:COURSE-035,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-019 a edu:Student ;
+    rdfs:label "Студент 019"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-019 ;
+    edu:enrolledIn edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-032,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-019"^^xsd:string ;
+    edu:interestedIn edu:COURSE-020,
+        edu:COURSE-029,
+        edu:COURSE-034,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-020 a edu:Student ;
+    rdfs:label "Студент 020"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-020 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-018,
+        edu:COURSE-019,
+        edu:COURSE-024,
+        edu:COURSE-029,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-020"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-021,
+        edu:COURSE-037 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-021 a edu:Student ;
+    rdfs:label "Студент 021"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-021 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-010,
+        edu:COURSE-020,
+        edu:COURSE-025,
+        edu:COURSE-030,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-021"^^xsd:string ;
+    edu:interestedIn edu:COURSE-023,
+        edu:COURSE-026,
+        edu:COURSE-029,
+        edu:COURSE-034 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-022 a edu:Student ;
+    rdfs:label "Студент 022"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-022 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-016,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-022"^^xsd:string ;
+    edu:interestedIn edu:COURSE-014,
+        edu:COURSE-015,
+        edu:COURSE-024,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-023 a edu:Student ;
+    rdfs:label "Студент 023"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-023 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-023"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-024,
+        edu:COURSE-026 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-024 a edu:Student ;
+    rdfs:label "Студент 024"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-024 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-020,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-024"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-016,
+        edu:COURSE-031 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-025 a edu:Student ;
+    rdfs:label "Студент 025"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-025 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-007,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-031 ;
+    edu:identifier "STUDENT-025"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-024,
+        edu:COURSE-025,
+        edu:COURSE-032 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-026 a edu:Student ;
+    rdfs:label "Студент 026"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-026 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-008,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-026"^^xsd:string ;
+    edu:interestedIn edu:COURSE-029,
+        edu:COURSE-033,
+        edu:COURSE-034,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-027 a edu:Student ;
+    rdfs:label "Студент 027"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-027 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-013,
+        edu:COURSE-025,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-027"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-016,
+        edu:COURSE-022,
+        edu:COURSE-034 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-028 a edu:Student ;
+    rdfs:label "Студент 028"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-028 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-019,
+        edu:COURSE-029,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-028"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-016,
+        edu:COURSE-017 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-029 a edu:Student ;
+    rdfs:label "Студент 029"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-029 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-006,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-035,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-029"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-013,
+        edu:COURSE-014,
+        edu:COURSE-034 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-030 a edu:Student ;
+    rdfs:label "Студент 030"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-030 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-026,
+        edu:COURSE-035,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-030"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-029,
+        edu:COURSE-034,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-031 a edu:Student ;
+    rdfs:label "Студент 031"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-031 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-029 ;
+    edu:identifier "STUDENT-031"^^xsd:string ;
+    edu:interestedIn edu:COURSE-008,
+        edu:COURSE-033,
+        edu:COURSE-036,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-032 a edu:Student ;
+    rdfs:label "Студент 032"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-032 ;
+    edu:enrolledIn edu:COURSE-018,
+        edu:COURSE-021,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-032"^^xsd:string ;
+    edu:interestedIn edu:COURSE-024,
+        edu:COURSE-026,
+        edu:COURSE-029,
+        edu:COURSE-030 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-033 a edu:Student ;
+    rdfs:label "Студент 033"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-033 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-006,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-033"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-013,
+        edu:COURSE-023,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-034 a edu:Student ;
+    rdfs:label "Студент 034"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-034 ;
+    edu:enrolledIn edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-024,
+        edu:COURSE-027,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-034"^^xsd:string ;
+    edu:interestedIn edu:COURSE-011,
+        edu:COURSE-013,
+        edu:COURSE-036,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-035 a edu:Student ;
+    rdfs:label "Студент 035"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-035 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-013,
+        edu:COURSE-023,
+        edu:COURSE-025,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-035"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-016,
+        edu:COURSE-022,
+        edu:COURSE-037 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-036 a edu:Student ;
+    rdfs:label "Студент 036"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-036 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-029,
+        edu:COURSE-033,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-036"^^xsd:string ;
+    edu:interestedIn edu:COURSE-018,
+        edu:COURSE-025,
+        edu:COURSE-027,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-037 a edu:Student ;
+    rdfs:label "Студент 037"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-037 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-030,
+        edu:COURSE-035,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-037"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-013,
+        edu:COURSE-016,
+        edu:COURSE-026 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-038 a edu:Student ;
+    rdfs:label "Студент 038"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-038 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-005,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-026,
+        edu:COURSE-031 ;
+    edu:identifier "STUDENT-038"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-028,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-039 a edu:Student ;
+    rdfs:label "Студент 039"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-039 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-003,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-039"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-025,
+        edu:COURSE-029,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-040 a edu:Student ;
+    rdfs:label "Студент 040"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-040 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-040"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-026,
+        edu:COURSE-027,
+        edu:COURSE-034 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-041 a edu:Student ;
+    rdfs:label "Студент 041"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-041 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-029,
+        edu:COURSE-031 ;
+    edu:identifier "STUDENT-041"^^xsd:string ;
+    edu:interestedIn edu:COURSE-009,
+        edu:COURSE-015,
+        edu:COURSE-020,
+        edu:COURSE-032 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-042 a edu:Student ;
+    rdfs:label "Студент 042"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-042 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-022,
+        edu:COURSE-024,
+        edu:COURSE-027,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-042"^^xsd:string ;
+    edu:interestedIn edu:COURSE-008,
+        edu:COURSE-009,
+        edu:COURSE-028,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-043 a edu:Student ;
+    rdfs:label "Студент 043"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-043 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-043"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-009,
+        edu:COURSE-011,
+        edu:COURSE-022 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-044 a edu:Student ;
+    rdfs:label "Студент 044"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-044 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-015,
+        edu:COURSE-029,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-044"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-007,
+        edu:COURSE-011,
+        edu:COURSE-016 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-045 a edu:Student ;
+    rdfs:label "Студент 045"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-045 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-006,
+        edu:COURSE-020,
+        edu:COURSE-025,
+        edu:COURSE-035,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-045"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-023,
+        edu:COURSE-029,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-046 a edu:Student ;
+    rdfs:label "Студент 046"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-046 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-023,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-046"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-047 a edu:Student ;
+    rdfs:label "Студент 047"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-047 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-015,
+        edu:COURSE-027,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-047"^^xsd:string ;
+    edu:interestedIn edu:COURSE-010,
+        edu:COURSE-020,
+        edu:COURSE-024,
+        edu:COURSE-030 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-048 a edu:Student ;
+    rdfs:label "Студент 048"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-048 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-048"^^xsd:string ;
+    edu:interestedIn edu:COURSE-016,
+        edu:COURSE-019,
+        edu:COURSE-022,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-049 a edu:Student ;
+    rdfs:label "Студент 049"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-049 ;
+    edu:enrolledIn edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-032,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-049"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-013,
+        edu:COURSE-025,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-050 a edu:Student ;
+    rdfs:label "Студент 050"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-050 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-035,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-050"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-019,
+        edu:COURSE-020,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-051 a edu:Student ;
+    rdfs:label "Студент 051"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-051 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-029,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-051"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-005,
+        edu:COURSE-012,
+        edu:COURSE-022 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-052 a edu:Student ;
+    rdfs:label "Студент 052"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-052 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-024,
+        edu:COURSE-029,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-052"^^xsd:string ;
+    edu:interestedIn edu:COURSE-022,
+        edu:COURSE-026,
+        edu:COURSE-027,
+        edu:COURSE-037 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-053 a edu:Student ;
+    rdfs:label "Студент 053"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-053 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-020,
+        edu:COURSE-025,
+        edu:COURSE-030,
+        edu:COURSE-035,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-053"^^xsd:string ;
+    edu:interestedIn edu:COURSE-019,
+        edu:COURSE-022,
+        edu:COURSE-026,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-054 a edu:Student ;
+    rdfs:label "Студент 054"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-054 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-013,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-054"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-018,
+        edu:COURSE-024,
+        edu:COURSE-028 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-055 a edu:Student ;
+    rdfs:label "Студент 055"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-055 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-016,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-055"^^xsd:string ;
+    edu:interestedIn edu:COURSE-014,
+        edu:COURSE-019,
+        edu:COURSE-035,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-056 a edu:Student ;
+    rdfs:label "Студент 056"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-056 ;
+    edu:enrolledIn edu:COURSE-008,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-024,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-056"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-017 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-057 a edu:Student ;
+    rdfs:label "Студент 057"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-057 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-021,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-057"^^xsd:string ;
+    edu:interestedIn edu:COURSE-015,
+        edu:COURSE-025,
+        edu:COURSE-034,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-058 a edu:Student ;
+    rdfs:label "Студент 058"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-058 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-017,
+        edu:COURSE-027,
+        edu:COURSE-032,
+        edu:COURSE-037,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-058"^^xsd:string ;
+    edu:interestedIn edu:COURSE-011,
+        edu:COURSE-018,
+        edu:COURSE-033,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-059 a edu:Student ;
+    rdfs:label "Студент 059"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-059 ;
+    edu:enrolledIn edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-059"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-017,
+        edu:COURSE-031 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-060 a edu:Student ;
+    rdfs:label "Студент 060"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-060 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-012,
+        edu:COURSE-024,
+        edu:COURSE-029,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-060"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-013,
+        edu:COURSE-016,
+        edu:COURSE-028 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-061 a edu:Student ;
+    rdfs:label "Студент 061"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-061 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-015,
+        edu:COURSE-020,
+        edu:COURSE-021,
+        edu:COURSE-025,
+        edu:COURSE-030 ;
+    edu:identifier "STUDENT-061"^^xsd:string ;
+    edu:interestedIn edu:COURSE-009,
+        edu:COURSE-013,
+        edu:COURSE-014,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-062 a edu:Student ;
+    rdfs:label "Студент 062"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-062 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-021,
+        edu:COURSE-031,
+        edu:COURSE-035,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-062"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-017,
+        edu:COURSE-023,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-063 a edu:Student ;
+    rdfs:label "Студент 063"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-063 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-014,
+        edu:COURSE-017,
+        edu:COURSE-027,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-063"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-018,
+        edu:COURSE-021,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-064 a edu:Student ;
+    rdfs:label "Студент 064"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-064 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-016,
+        edu:COURSE-018,
+        edu:COURSE-028,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-064"^^xsd:string ;
+    edu:interestedIn edu:COURSE-009,
+        edu:COURSE-026,
+        edu:COURSE-029,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-065 a edu:Student ;
+    rdfs:label "Студент 065"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-065 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-014,
+        edu:COURSE-016,
+        edu:COURSE-026 ;
+    edu:identifier "STUDENT-065"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-004,
+        edu:COURSE-008,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-066 a edu:Student ;
+    rdfs:label "Студент 066"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-066 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-028,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-066"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-011,
+        edu:COURSE-023,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-067 a edu:Student ;
+    rdfs:label "Студент 067"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-067 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-023,
+        edu:COURSE-036,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-067"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-019,
+        edu:COURSE-039,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-068 a edu:Student ;
+    rdfs:label "Студент 068"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-068 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-019,
+        edu:COURSE-034,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-068"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-005,
+        edu:COURSE-018,
+        edu:COURSE-021 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-069 a edu:Student ;
+    rdfs:label "Студент 069"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-069 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-021,
+        edu:COURSE-035,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-069"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-029,
+        edu:COURSE-031,
+        edu:COURSE-032 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-070 a edu:Student ;
+    rdfs:label "Студент 070"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-070 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-019,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-070"^^xsd:string ;
+    edu:interestedIn edu:COURSE-020,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-071 a edu:Student ;
+    rdfs:label "Студент 071"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-071 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027 ;
+    edu:identifier "STUDENT-071"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-028 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-072 a edu:Student ;
+    rdfs:label "Студент 072"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-072 ;
+    edu:enrolledIn edu:COURSE-008,
+        edu:COURSE-009,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-072"^^xsd:string ;
+    edu:interestedIn edu:COURSE-012,
+        edu:COURSE-014,
+        edu:COURSE-027,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-073 a edu:Student ;
+    rdfs:label "Студент 073"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-073 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-016,
+        edu:COURSE-028,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-073"^^xsd:string ;
+    edu:interestedIn edu:COURSE-019,
+        edu:COURSE-025,
+        edu:COURSE-027,
+        edu:COURSE-034 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-074 a edu:Student ;
+    rdfs:label "Студент 074"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-074 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-074"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-019,
+        edu:COURSE-023 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-075 a edu:Student ;
+    rdfs:label "Студент 075"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-075 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-029,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-075"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-011,
+        edu:COURSE-019,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-076 a edu:Student ;
+    rdfs:label "Студент 076"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-076 ;
+    edu:enrolledIn edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-016,
+        edu:COURSE-024,
+        edu:COURSE-029,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-076"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-013,
+        edu:COURSE-015,
+        edu:COURSE-031 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-077 a edu:Student ;
+    rdfs:label "Студент 077"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-077 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-020,
+        edu:COURSE-025,
+        edu:COURSE-032,
+        edu:COURSE-035 ;
+    edu:identifier "STUDENT-077"^^xsd:string ;
+    edu:interestedIn edu:COURSE-011,
+        edu:COURSE-027,
+        edu:COURSE-031,
+        edu:COURSE-034 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-078 a edu:Student ;
+    rdfs:label "Студент 078"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-078 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-078"^^xsd:string ;
+    edu:interestedIn edu:COURSE-022,
+        edu:COURSE-032,
+        edu:COURSE-037,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-079 a edu:Student ;
+    rdfs:label "Студент 079"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-079 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-027,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-079"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-018,
+        edu:COURSE-031,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-080 a edu:Student ;
+    rdfs:label "Студент 080"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-080 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-003,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-080"^^xsd:string ;
+    edu:interestedIn edu:COURSE-024,
+        edu:COURSE-026,
+        edu:COURSE-030,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-081 a edu:Student ;
+    rdfs:label "Студент 081"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-081 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-009,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-031 ;
+    edu:identifier "STUDENT-081"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-007,
+        edu:COURSE-014,
+        edu:COURSE-028 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-082 a edu:Student ;
+    rdfs:label "Студент 082"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-082 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-035,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-082"^^xsd:string ;
+    edu:interestedIn edu:COURSE-019,
+        edu:COURSE-020,
+        edu:COURSE-028,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-083 a edu:Student ;
+    rdfs:label "Студент 083"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-083 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-019,
+        edu:COURSE-023,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-083"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-010,
+        edu:COURSE-017,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-084 a edu:Student ;
+    rdfs:label "Студент 084"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-084 ;
+    edu:enrolledIn edu:COURSE-009,
+        edu:COURSE-012,
+        edu:COURSE-019,
+        edu:COURSE-024,
+        edu:COURSE-029,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-084"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-006,
+        edu:COURSE-023,
+        edu:COURSE-030 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-085 a edu:Student ;
+    rdfs:label "Студент 085"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-085 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-015,
+        edu:COURSE-020,
+        edu:COURSE-025,
+        edu:COURSE-030,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-085"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-014,
+        edu:COURSE-031,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-086 a edu:Student ;
+    rdfs:label "Студент 086"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-086 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-002,
+        edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-086"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-005,
+        edu:COURSE-025,
+        edu:COURSE-028 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-087 a edu:Student ;
+    rdfs:label "Студент 087"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-087 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-023,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-087"^^xsd:string ;
+    edu:interestedIn edu:COURSE-008,
+        edu:COURSE-024,
+        edu:COURSE-034,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-088 a edu:Student ;
+    rdfs:label "Студент 088"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-088 ;
+    edu:enrolledIn edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-031,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-088"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-017,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-089 a edu:Student ;
+    rdfs:label "Студент 089"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-089 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-019,
+        edu:COURSE-021,
+        edu:COURSE-026 ;
+    edu:identifier "STUDENT-089"^^xsd:string ;
+    edu:interestedIn edu:COURSE-009,
+        edu:COURSE-015,
+        edu:COURSE-017,
+        edu:COURSE-018 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-090 a edu:Student ;
+    rdfs:label "Студент 090"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-090 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-017,
+        edu:COURSE-019,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-090"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-025,
+        edu:COURSE-036,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-091 a edu:Student ;
+    rdfs:label "Студент 091"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-091 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-091"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-009,
+        edu:COURSE-034,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-092 a edu:Student ;
+    rdfs:label "Студент 092"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-092 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-026,
+        edu:COURSE-029,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-092"^^xsd:string ;
+    edu:interestedIn edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-021,
+        edu:COURSE-022 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-093 a edu:Student ;
+    rdfs:label "Студент 093"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-093 ;
+    edu:enrolledIn edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-025,
+        edu:COURSE-035,
+        edu:COURSE-036,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-093"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-011,
+        edu:COURSE-017,
+        edu:COURSE-022 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-094 a edu:Student ;
+    rdfs:label "Студент 094"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-094 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-094"^^xsd:string ;
+    edu:interestedIn edu:COURSE-014,
+        edu:COURSE-019,
+        edu:COURSE-030,
+        edu:COURSE-034 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-095 a edu:Student ;
+    rdfs:label "Студент 095"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-095 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-019,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-095"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-035,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-096 a edu:Student ;
+    rdfs:label "Студент 096"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-096 ;
+    edu:enrolledIn edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-096"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-032,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-097 a edu:Student ;
+    rdfs:label "Студент 097"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-097 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-036,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-097"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-019,
+        edu:COURSE-025,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-098 a edu:Student ;
+    rdfs:label "Студент 098"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-098 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-012,
+        edu:COURSE-022,
+        edu:COURSE-026,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-098"^^xsd:string ;
+    edu:interestedIn edu:COURSE-008,
+        edu:COURSE-029,
+        edu:COURSE-033,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-099 a edu:Student ;
+    rdfs:label "Студент 099"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-099 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-019,
+        edu:COURSE-023,
+        edu:COURSE-028 ;
+    edu:identifier "STUDENT-099"^^xsd:string ;
+    edu:interestedIn edu:COURSE-016,
+        edu:COURSE-020,
+        edu:COURSE-025,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-100 a edu:Student ;
+    rdfs:label "Студент 100"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-100 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-014,
+        edu:COURSE-019,
+        edu:COURSE-027,
+        edu:COURSE-034,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-100"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-007,
+        edu:COURSE-025,
+        edu:COURSE-031 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-101 a edu:Student ;
+    rdfs:label "Студент 101"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-001 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-020,
+        edu:COURSE-030,
+        edu:COURSE-035,
+        edu:COURSE-037,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-101"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-008,
+        edu:COURSE-009,
+        edu:COURSE-024 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-102 a edu:Student ;
+    rdfs:label "Студент 102"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-002 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-102"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-012,
+        edu:COURSE-020,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-103 a edu:Student ;
+    rdfs:label "Студент 103"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-003 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-008,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-103"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-009,
+        edu:COURSE-015,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-104 a edu:Student ;
+    rdfs:label "Студент 104"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-004 ;
+    edu:enrolledIn edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-023,
+        edu:COURSE-031,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-104"^^xsd:string ;
+    edu:interestedIn edu:COURSE-010,
+        edu:COURSE-012,
+        edu:COURSE-020,
+        edu:COURSE-030 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-105 a edu:Student ;
+    rdfs:label "Студент 105"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-005 ;
+    edu:enrolledIn edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-024,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-105"^^xsd:string ;
+    edu:interestedIn edu:COURSE-009,
+        edu:COURSE-029,
+        edu:COURSE-033,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-106 a edu:Student ;
+    rdfs:label "Студент 106"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-006 ;
+    edu:enrolledIn edu:COURSE-012,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-032,
+        edu:COURSE-036,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-106"^^xsd:string ;
+    edu:interestedIn edu:COURSE-011,
+        edu:COURSE-020,
+        edu:COURSE-024,
+        edu:COURSE-030 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-107 a edu:Student ;
+    rdfs:label "Студент 107"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-007 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-018,
+        edu:COURSE-021,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-107"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-002,
+        edu:COURSE-004,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-108 a edu:Student ;
+    rdfs:label "Студент 108"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-008 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-005,
+        edu:COURSE-009,
+        edu:COURSE-029,
+        edu:COURSE-034,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-108"^^xsd:string ;
+    edu:interestedIn edu:COURSE-012,
+        edu:COURSE-022,
+        edu:COURSE-023,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-109 a edu:Student ;
+    rdfs:label "Студент 109"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-009 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-020,
+        edu:COURSE-030,
+        edu:COURSE-033,
+        edu:COURSE-035,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-109"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-008,
+        edu:COURSE-014,
+        edu:COURSE-032 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-110 a edu:Student ;
+    rdfs:label "Студент 110"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-010 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-028,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-110"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-013,
+        edu:COURSE-019,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-111 a edu:Student ;
+    rdfs:label "Студент 111"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-011 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-005,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-027,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-111"^^xsd:string ;
+    edu:interestedIn edu:COURSE-015,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-112 a edu:Student ;
+    rdfs:label "Студент 112"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-012 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-024,
+        edu:COURSE-028,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-112"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-009,
+        edu:COURSE-016,
+        edu:COURSE-037 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-113 a edu:Student ;
+    rdfs:label "Студент 113"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-013 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-028,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-113"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-005,
+        edu:COURSE-013,
+        edu:COURSE-015 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-114 a edu:Student ;
+    rdfs:label "Студент 114"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-014 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-008,
+        edu:COURSE-017,
+        edu:COURSE-027,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-114"^^xsd:string ;
+    edu:interestedIn edu:COURSE-013,
+        edu:COURSE-024,
+        edu:COURSE-036,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-115 a edu:Student ;
+    rdfs:label "Студент 115"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-015 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-013,
+        edu:COURSE-015,
+        edu:COURSE-023,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-115"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-022,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-116 a edu:Student ;
+    rdfs:label "Студент 116"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-016 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-024,
+        edu:COURSE-027,
+        edu:COURSE-029,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-116"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-117 a edu:Student ;
+    rdfs:label "Студент 117"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-017 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-013,
+        edu:COURSE-020,
+        edu:COURSE-025,
+        edu:COURSE-030 ;
+    edu:identifier "STUDENT-117"^^xsd:string ;
+    edu:interestedIn edu:COURSE-022,
+        edu:COURSE-023,
+        edu:COURSE-026,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-118 a edu:Student ;
+    rdfs:label "Студент 118"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-018 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-006,
+        edu:COURSE-016,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-118"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-028,
+        edu:COURSE-030 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-119 a edu:Student ;
+    rdfs:label "Студент 119"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-019 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-032,
+        edu:COURSE-035 ;
+    edu:identifier "STUDENT-119"^^xsd:string ;
+    edu:interestedIn edu:COURSE-016,
+        edu:COURSE-028,
+        edu:COURSE-029,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-120 a edu:Student ;
+    rdfs:label "Студент 120"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-020 ;
+    edu:enrolledIn edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-038,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-120"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-010,
+        edu:COURSE-016,
+        edu:COURSE-032 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-121 a edu:Student ;
+    rdfs:label "Студент 121"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-021 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-031,
+        edu:COURSE-035 ;
+    edu:identifier "STUDENT-121"^^xsd:string ;
+    edu:interestedIn edu:COURSE-008,
+        edu:COURSE-015,
+        edu:COURSE-019,
+        edu:COURSE-020 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-122 a edu:Student ;
+    rdfs:label "Студент 122"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-022 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-015,
+        edu:COURSE-022,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-122"^^xsd:string ;
+    edu:interestedIn edu:COURSE-011,
+        edu:COURSE-020,
+        edu:COURSE-033,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-123 a edu:Student ;
+    rdfs:label "Студент 123"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-023 ;
+    edu:enrolledIn edu:COURSE-008,
+        edu:COURSE-010,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-123"^^xsd:string ;
+    edu:interestedIn edu:COURSE-019,
+        edu:COURSE-032,
+        edu:COURSE-036,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-124 a edu:Student ;
+    rdfs:label "Студент 124"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-024 ;
+    edu:enrolledIn edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-024,
+        edu:COURSE-027,
+        edu:COURSE-029,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-124"^^xsd:string ;
+    edu:interestedIn edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-021,
+        edu:COURSE-023 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-125 a edu:Student ;
+    rdfs:label "Студент 125"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-025 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-009,
+        edu:COURSE-015,
+        edu:COURSE-020,
+        edu:COURSE-030,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-125"^^xsd:string ;
+    edu:interestedIn edu:COURSE-008,
+        edu:COURSE-014,
+        edu:COURSE-017,
+        edu:COURSE-028 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-126 a edu:Student ;
+    rdfs:label "Студент 126"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-026 ;
+    edu:enrolledIn edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-020,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-031 ;
+    edu:identifier "STUDENT-126"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-012,
+        edu:COURSE-029,
+        edu:COURSE-032 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-127 a edu:Student ;
+    rdfs:label "Студент 127"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-027 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-031,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-127"^^xsd:string ;
+    edu:interestedIn edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-018,
+        edu:COURSE-024 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-128 a edu:Student ;
+    rdfs:label "Студент 128"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-028 ;
+    edu:enrolledIn edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-033,
+        edu:COURSE-038,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-128"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-007,
+        edu:COURSE-011,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-129 a edu:Student ;
+    rdfs:label "Студент 129"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-029 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-003,
+        edu:COURSE-006,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-031 ;
+    edu:identifier "STUDENT-129"^^xsd:string ;
+    edu:interestedIn edu:COURSE-008,
+        edu:COURSE-009,
+        edu:COURSE-019,
+        edu:COURSE-037 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-130 a edu:Student ;
+    rdfs:label "Студент 130"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-030 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-016,
+        edu:COURSE-017,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-130"^^xsd:string ;
+    edu:interestedIn edu:COURSE-008,
+        edu:COURSE-009,
+        edu:COURSE-011,
+        edu:COURSE-020 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-131 a edu:Student ;
+    rdfs:label "Студент 131"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-031 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-025,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-131"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-016,
+        edu:COURSE-017,
+        edu:COURSE-020 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-132 a edu:Student ;
+    rdfs:label "Студент 132"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-032 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-005,
+        edu:COURSE-014,
+        edu:COURSE-024,
+        edu:COURSE-029,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-132"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-011,
+        edu:COURSE-027,
+        edu:COURSE-032 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-133 a edu:Student ;
+    rdfs:label "Студент 133"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-033 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-006,
+        edu:COURSE-020,
+        edu:COURSE-030,
+        edu:COURSE-035,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-133"^^xsd:string ;
+    edu:interestedIn edu:COURSE-011,
+        edu:COURSE-019,
+        edu:COURSE-022,
+        edu:COURSE-032 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-134 a edu:Student ;
+    rdfs:label "Студент 134"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-034 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-008,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-134"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-013,
+        edu:COURSE-025,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-135 a edu:Student ;
+    rdfs:label "Студент 135"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-035 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-020,
+        edu:COURSE-027,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-135"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-026 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-136 a edu:Student ;
+    rdfs:label "Студент 136"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-036 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-009,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-136"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-017,
+        edu:COURSE-027,
+        edu:COURSE-030 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-137 a edu:Student ;
+    rdfs:label "Студент 137"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-037 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-031,
+        edu:COURSE-036,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-137"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-138 a edu:Student ;
+    rdfs:label "Студент 138"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-038 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-034,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-138"^^xsd:string ;
+    edu:interestedIn edu:COURSE-015,
+        edu:COURSE-016,
+        edu:COURSE-019,
+        edu:COURSE-031 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-139 a edu:Student ;
+    rdfs:label "Студент 139"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-039 ;
+    edu:enrolledIn edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-025,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-139"^^xsd:string ;
+    edu:interestedIn edu:COURSE-014,
+        edu:COURSE-022,
+        edu:COURSE-024,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-140 a edu:Student ;
+    rdfs:label "Студент 140"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-040 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-010,
+        edu:COURSE-014,
+        edu:COURSE-019,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-140"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-002,
+        edu:COURSE-013,
+        edu:COURSE-026 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-141 a edu:Student ;
+    rdfs:label "Студент 141"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-041 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-010,
+        edu:COURSE-020,
+        edu:COURSE-025,
+        edu:COURSE-030,
+        edu:COURSE-035 ;
+    edu:identifier "STUDENT-141"^^xsd:string ;
+    edu:interestedIn edu:COURSE-013,
+        edu:COURSE-017,
+        edu:COURSE-021,
+        edu:COURSE-037 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-142 a edu:Student ;
+    rdfs:label "Студент 142"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-042 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-011,
+        edu:COURSE-021,
+        edu:COURSE-024,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-142"^^xsd:string ;
+    edu:interestedIn edu:COURSE-022,
+        edu:COURSE-032,
+        edu:COURSE-033,
+        edu:COURSE-037 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-143 a edu:Student ;
+    rdfs:label "Студент 143"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-043 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-020,
+        edu:COURSE-027,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-143"^^xsd:string ;
+    edu:interestedIn edu:COURSE-009,
+        edu:COURSE-011,
+        edu:COURSE-021,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-144 a edu:Student ;
+    rdfs:label "Студент 144"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-044 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-026,
+        edu:COURSE-028 ;
+    edu:identifier "STUDENT-144"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-005,
+        edu:COURSE-021,
+        edu:COURSE-024 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-145 a edu:Student ;
+    rdfs:label "Студент 145"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-045 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-012,
+        edu:COURSE-016,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-145"^^xsd:string ;
+    edu:interestedIn edu:COURSE-014,
+        edu:COURSE-020,
+        edu:COURSE-023,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-146 a edu:Student ;
+    rdfs:label "Студент 146"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-046 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-003,
+        edu:COURSE-012,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-146"^^xsd:string ;
+    edu:interestedIn edu:COURSE-010,
+        edu:COURSE-035,
+        edu:COURSE-036,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-147 a edu:Student ;
+    rdfs:label "Студент 147"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-047 ;
+    edu:enrolledIn edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-016,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-147"^^xsd:string ;
+    edu:interestedIn edu:COURSE-015,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-032 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-148 a edu:Student ;
+    rdfs:label "Студент 148"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-048 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-019,
+        edu:COURSE-024,
+        edu:COURSE-034,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-148"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-012,
+        edu:COURSE-018,
+        edu:COURSE-021 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-149 a edu:Student ;
+    rdfs:label "Студент 149"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-049 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-006,
+        edu:COURSE-015,
+        edu:COURSE-025,
+        edu:COURSE-035,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-149"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-014,
+        edu:COURSE-021,
+        edu:COURSE-032 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-150 a edu:Student ;
+    rdfs:label "Студент 150"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-050 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-013,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-031 ;
+    edu:identifier "STUDENT-150"^^xsd:string ;
+    edu:interestedIn edu:COURSE-008,
+        edu:COURSE-017,
+        edu:COURSE-028,
+        edu:COURSE-030 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-151 a edu:Student ;
+    rdfs:label "Студент 151"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-051 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-037,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-151"^^xsd:string ;
+    edu:interestedIn edu:COURSE-020,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-152 a edu:Student ;
+    rdfs:label "Студент 152"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-052 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-025,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-152"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-015,
+        edu:COURSE-017,
+        edu:COURSE-019 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-153 a edu:Student ;
+    rdfs:label "Студент 153"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-053 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-021,
+        edu:COURSE-031,
+        edu:COURSE-036,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-153"^^xsd:string ;
+    edu:interestedIn edu:COURSE-017,
+        edu:COURSE-019,
+        edu:COURSE-020,
+        edu:COURSE-025 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-154 a edu:Student ;
+    rdfs:label "Студент 154"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-054 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-022,
+        edu:COURSE-026,
+        edu:COURSE-027,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-154"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-016,
+        edu:COURSE-018,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-155 a edu:Student ;
+    rdfs:label "Студент 155"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-055 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-155"^^xsd:string ;
+    edu:interestedIn edu:COURSE-010,
+        edu:COURSE-012,
+        edu:COURSE-016,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-156 a edu:Student ;
+    rdfs:label "Студент 156"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-056 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-024,
+        edu:COURSE-026,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-156"^^xsd:string ;
+    edu:interestedIn edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-031,
+        edu:COURSE-037 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-157 a edu:Student ;
+    rdfs:label "Студент 157"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-057 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-020,
+        edu:COURSE-025 ;
+    edu:identifier "STUDENT-157"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-009,
+        edu:COURSE-019,
+        edu:COURSE-022 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-158 a edu:Student ;
+    rdfs:label "Студент 158"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-058 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-012,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-158"^^xsd:string ;
+    edu:interestedIn edu:COURSE-015,
+        edu:COURSE-017,
+        edu:COURSE-023,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-159 a edu:Student ;
+    rdfs:label "Студент 159"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-059 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-003,
+        edu:COURSE-007,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-159"^^xsd:string ;
+    edu:interestedIn edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-031,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-160 a edu:Student ;
+    rdfs:label "Студент 160"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-060 ;
+    edu:enrolledIn edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-032,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-160"^^xsd:string ;
+    edu:interestedIn edu:COURSE-019,
+        edu:COURSE-026,
+        edu:COURSE-030,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-161 a edu:Student ;
+    rdfs:label "Студент 161"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-061 ;
+    edu:enrolledIn edu:COURSE-006,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-036,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-161"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-020,
+        edu:COURSE-028,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-162 a edu:Student ;
+    rdfs:label "Студент 162"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-062 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-028,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-162"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-005,
+        edu:COURSE-011,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-163 a edu:Student ;
+    rdfs:label "Студент 163"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-063 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-004,
+        edu:COURSE-013,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-163"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-007,
+        edu:COURSE-010,
+        edu:COURSE-027 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-164 a edu:Student ;
+    rdfs:label "Студент 164"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-064 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-010,
+        edu:COURSE-014,
+        edu:COURSE-034,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-164"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-006,
+        edu:COURSE-013,
+        edu:COURSE-038 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-165 a edu:Student ;
+    rdfs:label "Студент 165"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-065 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-020,
+        edu:COURSE-029,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-165"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-007,
+        edu:COURSE-009 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-166 a edu:Student ;
+    rdfs:label "Студент 166"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-066 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-019,
+        edu:COURSE-026 ;
+    edu:identifier "STUDENT-166"^^xsd:string ;
+    edu:interestedIn edu:COURSE-008,
+        edu:COURSE-009,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-167 a edu:Student ;
+    rdfs:label "Студент 167"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-067 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-012,
+        edu:COURSE-022,
+        edu:COURSE-032,
+        edu:COURSE-036,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-167"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-010,
+        edu:COURSE-014,
+        edu:COURSE-021 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-168 a edu:Student ;
+    rdfs:label "Студент 168"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-068 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-032,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-168"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-030,
+        edu:COURSE-035,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-169 a edu:Student ;
+    rdfs:label "Студент 169"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-069 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-026,
+        edu:COURSE-032,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-169"^^xsd:string ;
+    edu:interestedIn edu:COURSE-018,
+        edu:COURSE-020,
+        edu:COURSE-030,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-170 a edu:Student ;
+    rdfs:label "Студент 170"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-070 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-009,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-170"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-013,
+        edu:COURSE-025,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-171 a edu:Student ;
+    rdfs:label "Студент 171"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-071 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-014,
+        edu:COURSE-023,
+        edu:COURSE-028 ;
+    edu:identifier "STUDENT-171"^^xsd:string ;
+    edu:interestedIn edu:COURSE-006,
+        edu:COURSE-012,
+        edu:COURSE-025,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-172 a edu:Student ;
+    rdfs:label "Студент 172"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-072 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-004,
+        edu:COURSE-024,
+        edu:COURSE-029,
+        edu:COURSE-034,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-172"^^xsd:string ;
+    edu:interestedIn edu:COURSE-010,
+        edu:COURSE-011,
+        edu:COURSE-030,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-173 a edu:Student ;
+    rdfs:label "Студент 173"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-073 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-020,
+        edu:COURSE-035,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-173"^^xsd:string ;
+    edu:interestedIn edu:COURSE-009,
+        edu:COURSE-016,
+        edu:COURSE-033,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-174 a edu:Student ;
+    rdfs:label "Студент 174"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-074 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-018,
+        edu:COURSE-021,
+        edu:COURSE-026 ;
+    edu:identifier "STUDENT-174"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-010,
+        edu:COURSE-022,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-175 a edu:Student ;
+    rdfs:label "Студент 175"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-075 ;
+    edu:enrolledIn edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-031,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-175"^^xsd:string ;
+    edu:interestedIn edu:COURSE-011,
+        edu:COURSE-020,
+        edu:COURSE-028,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-176 a edu:Student ;
+    rdfs:label "Студент 176"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-076 ;
+    edu:enrolledIn edu:COURSE-007,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-176"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-024,
+        edu:COURSE-034,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-177 a edu:Student ;
+    rdfs:label "Студент 177"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-077 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-021,
+        edu:COURSE-032,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-177"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-004,
+        edu:COURSE-020,
+        edu:COURSE-027 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-178 a edu:Student ;
+    rdfs:label "Студент 178"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-078 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-013,
+        edu:COURSE-017,
+        edu:COURSE-027,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-178"^^xsd:string ;
+    edu:interestedIn edu:COURSE-003,
+        edu:COURSE-006,
+        edu:COURSE-010,
+        edu:COURSE-034 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-179 a edu:Student ;
+    rdfs:label "Студент 179"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-079 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-028,
+        edu:COURSE-030,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-179"^^xsd:string ;
+    edu:interestedIn edu:COURSE-002,
+        edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-026 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-180 a edu:Student ;
+    rdfs:label "Студент 180"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-080 ;
+    edu:enrolledIn edu:COURSE-009,
+        edu:COURSE-019,
+        edu:COURSE-024,
+        edu:COURSE-025,
+        edu:COURSE-029,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-180"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-017,
+        edu:COURSE-028,
+        edu:COURSE-031 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-181 a edu:Student ;
+    rdfs:label "Студент 181"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-081 ;
+    edu:enrolledIn edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-025,
+        edu:COURSE-030,
+        edu:COURSE-034,
+        edu:COURSE-040 ;
+    edu:identifier "STUDENT-181"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-182 a edu:Student ;
+    rdfs:label "Студент 182"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-082 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-026,
+        edu:COURSE-034,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-182"^^xsd:string ;
+    edu:interestedIn edu:COURSE-010,
+        edu:COURSE-024,
+        edu:COURSE-027,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-183 a edu:Student ;
+    rdfs:label "Студент 183"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-083 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-183"^^xsd:string ;
+    edu:interestedIn edu:COURSE-015,
+        edu:COURSE-016,
+        edu:COURSE-023,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-184 a edu:Student ;
+    rdfs:label "Студент 184"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-084 ;
+    edu:enrolledIn edu:COURSE-008,
+        edu:COURSE-012,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028 ;
+    edu:identifier "STUDENT-184"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-011,
+        edu:COURSE-024,
+        edu:COURSE-027 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-185 a edu:Student ;
+    rdfs:label "Студент 185"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-085 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-031,
+        edu:COURSE-036,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-185"^^xsd:string ;
+    edu:interestedIn edu:COURSE-015,
+        edu:COURSE-018,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-186 a edu:Student ;
+    rdfs:label "Студент 186"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-086 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-003,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-186"^^xsd:string ;
+    edu:interestedIn edu:COURSE-009,
+        edu:COURSE-020,
+        edu:COURSE-033,
+        edu:COURSE-036 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-187 a edu:Student ;
+    rdfs:label "Студент 187"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-087 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-013,
+        edu:COURSE-023,
+        edu:COURSE-026,
+        edu:COURSE-028,
+        edu:COURSE-033 ;
+    edu:identifier "STUDENT-187"^^xsd:string ;
+    edu:interestedIn edu:COURSE-005,
+        edu:COURSE-022,
+        edu:COURSE-029,
+        edu:COURSE-034 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-188 a edu:Student ;
+    rdfs:label "Студент 188"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-088 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-027,
+        edu:COURSE-034,
+        edu:COURSE-039 ;
+    edu:identifier "STUDENT-188"^^xsd:string ;
+    edu:interestedIn edu:COURSE-012,
+        edu:COURSE-020,
+        edu:COURSE-025,
+        edu:COURSE-033 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-189 a edu:Student ;
+    rdfs:label "Студент 189"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-089 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-025,
+        edu:COURSE-030,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-189"^^xsd:string ;
+    edu:interestedIn edu:COURSE-011,
+        edu:COURSE-023,
+        edu:COURSE-026,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-190 a edu:Student ;
+    rdfs:label "Студент 190"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-090 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-031,
+        edu:COURSE-034 ;
+    edu:identifier "STUDENT-190"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-019,
+        edu:COURSE-022,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-191 a edu:Student ;
+    rdfs:label "Студент 191"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-091 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-026,
+        edu:COURSE-032,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-191"^^xsd:string ;
+    edu:interestedIn edu:COURSE-014,
+        edu:COURSE-030,
+        edu:COURSE-035,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-192 a edu:Student ;
+    rdfs:label "Студент 192"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-092 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-024,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-192"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-019,
+        edu:COURSE-022,
+        edu:COURSE-029 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-193 a edu:Student ;
+    rdfs:label "Студент 193"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-001 ;
+    edu:completesProject edu:PROJECT-093 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-011,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-033,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-193"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-010,
+        edu:COURSE-013,
+        edu:COURSE-035 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-194 a edu:Student ;
+    rdfs:label "Студент 194"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-002 ;
+    edu:completesProject edu:PROJECT-094 ;
+    edu:enrolledIn edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-028,
+        edu:COURSE-032 ;
+    edu:identifier "STUDENT-194"^^xsd:string ;
+    edu:interestedIn edu:COURSE-013,
+        edu:COURSE-015,
+        edu:COURSE-029,
+        edu:COURSE-030 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-195 a edu:Student ;
+    rdfs:label "Студент 195"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-003 ;
+    edu:completesProject edu:PROJECT-095 ;
+    edu:enrolledIn edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-028,
+        edu:COURSE-032,
+        edu:COURSE-033,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-195"^^xsd:string ;
+    edu:interestedIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-016,
+        edu:COURSE-021 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-196 a edu:Student ;
+    rdfs:label "Студент 196"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-004 ;
+    edu:completesProject edu:PROJECT-096 ;
+    edu:enrolledIn edu:COURSE-004,
+        edu:COURSE-019,
+        edu:COURSE-024,
+        edu:COURSE-029,
+        edu:COURSE-034,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-196"^^xsd:string ;
+    edu:interestedIn edu:COURSE-007,
+        edu:COURSE-008,
+        edu:COURSE-016,
+        edu:COURSE-025 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-197 a edu:Student ;
+    rdfs:label "Студент 197"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-005 ;
+    edu:completesProject edu:PROJECT-097 ;
+    edu:enrolledIn edu:COURSE-005,
+        edu:COURSE-009,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-025,
+        edu:COURSE-035 ;
+    edu:identifier "STUDENT-197"^^xsd:string ;
+    edu:interestedIn edu:COURSE-014,
+        edu:COURSE-017,
+        edu:COURSE-019,
+        edu:COURSE-031 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-198 a edu:Student ;
+    rdfs:label "Студент 198"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-006 ;
+    edu:completesProject edu:PROJECT-098 ;
+    edu:enrolledIn edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-018,
+        edu:COURSE-021,
+        edu:COURSE-031,
+        edu:COURSE-036 ;
+    edu:identifier "STUDENT-198"^^xsd:string ;
+    edu:interestedIn edu:COURSE-010,
+        edu:COURSE-025,
+        edu:COURSE-038,
+        edu:COURSE-039 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-199 a edu:Student ;
+    rdfs:label "Студент 199"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-007 ;
+    edu:completesProject edu:PROJECT-099 ;
+    edu:enrolledIn edu:COURSE-002,
+        edu:COURSE-009,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-027,
+        edu:COURSE-037 ;
+    edu:identifier "STUDENT-199"^^xsd:string ;
+    edu:interestedIn edu:COURSE-011,
+        edu:COURSE-020,
+        edu:COURSE-033,
+        edu:COURSE-040 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:STUDENT-200 a edu:Student ;
+    rdfs:label "Студент 200"@uk ;
+    edu:belongsToGroup edu:ACADEMICGROUP-008 ;
+    edu:completesProject edu:PROJECT-100 ;
+    edu:enrolledIn edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-037,
+        edu:COURSE-038 ;
+    edu:identifier "STUDENT-200"^^xsd:string ;
+    edu:interestedIn edu:COURSE-004,
+        edu:COURSE-016,
+        edu:COURSE-022,
+        edu:COURSE-024 ;
+    edu:studiesAt edu:UNIVERSITY-001 .
+
+edu:TEACHER-001 a edu:Teacher ;
+    rdfs:label "Викладач 001"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-001 ;
+    edu:identifier "TEACHER-001"^^xsd:string ;
+    edu:teaches edu:COURSE-001,
+        edu:COURSE-026 .
+
+edu:TEACHER-002 a edu:Teacher ;
+    rdfs:label "Викладач 002"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-002 ;
+    edu:identifier "TEACHER-002"^^xsd:string ;
+    edu:teaches edu:COURSE-002,
+        edu:COURSE-027 .
+
+edu:TEACHER-003 a edu:Teacher ;
+    rdfs:label "Викладач 003"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-003 ;
+    edu:identifier "TEACHER-003"^^xsd:string ;
+    edu:teaches edu:COURSE-003,
+        edu:COURSE-028 .
+
+edu:TEACHER-004 a edu:Teacher ;
+    rdfs:label "Викладач 004"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-004 ;
+    edu:identifier "TEACHER-004"^^xsd:string ;
+    edu:teaches edu:COURSE-004,
+        edu:COURSE-029 .
+
+edu:TEACHER-005 a edu:Teacher ;
+    rdfs:label "Викладач 005"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-005 ;
+    edu:identifier "TEACHER-005"^^xsd:string ;
+    edu:teaches edu:COURSE-005,
+        edu:COURSE-030 .
+
+edu:TEACHER-006 a edu:Teacher ;
+    rdfs:label "Викладач 006"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-001 ;
+    edu:identifier "TEACHER-006"^^xsd:string ;
+    edu:teaches edu:COURSE-006,
+        edu:COURSE-031 .
+
+edu:TEACHER-007 a edu:Teacher ;
+    rdfs:label "Викладач 007"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-002 ;
+    edu:identifier "TEACHER-007"^^xsd:string ;
+    edu:teaches edu:COURSE-007,
+        edu:COURSE-032 .
+
+edu:TEACHER-008 a edu:Teacher ;
+    rdfs:label "Викладач 008"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-003 ;
+    edu:identifier "TEACHER-008"^^xsd:string ;
+    edu:teaches edu:COURSE-008,
+        edu:COURSE-033 .
+
+edu:TEACHER-009 a edu:Teacher ;
+    rdfs:label "Викладач 009"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-004 ;
+    edu:identifier "TEACHER-009"^^xsd:string ;
+    edu:teaches edu:COURSE-009,
+        edu:COURSE-034 .
+
+edu:TEACHER-010 a edu:Teacher ;
+    rdfs:label "Викладач 010"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-005 ;
+    edu:identifier "TEACHER-010"^^xsd:string ;
+    edu:teaches edu:COURSE-010,
+        edu:COURSE-035 .
+
+edu:TEACHER-011 a edu:Teacher ;
+    rdfs:label "Викладач 011"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-001 ;
+    edu:identifier "TEACHER-011"^^xsd:string ;
+    edu:teaches edu:COURSE-011,
+        edu:COURSE-036 .
+
+edu:TEACHER-012 a edu:Teacher ;
+    rdfs:label "Викладач 012"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-002 ;
+    edu:identifier "TEACHER-012"^^xsd:string ;
+    edu:teaches edu:COURSE-012,
+        edu:COURSE-037 .
+
+edu:TEACHER-013 a edu:Teacher ;
+    rdfs:label "Викладач 013"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-003 ;
+    edu:identifier "TEACHER-013"^^xsd:string ;
+    edu:teaches edu:COURSE-013,
+        edu:COURSE-038 .
+
+edu:TEACHER-014 a edu:Teacher ;
+    rdfs:label "Викладач 014"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-004 ;
+    edu:identifier "TEACHER-014"^^xsd:string ;
+    edu:teaches edu:COURSE-014,
+        edu:COURSE-039 .
+
+edu:TEACHER-015 a edu:Teacher ;
+    rdfs:label "Викладач 015"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-005 ;
+    edu:identifier "TEACHER-015"^^xsd:string ;
+    edu:teaches edu:COURSE-015,
+        edu:COURSE-040 .
+
+edu:TEACHER-016 a edu:Teacher ;
+    rdfs:label "Викладач 016"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-001 ;
+    edu:identifier "TEACHER-016"^^xsd:string ;
+    edu:teaches edu:COURSE-016 .
+
+edu:TEACHER-017 a edu:Teacher ;
+    rdfs:label "Викладач 017"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-002 ;
+    edu:identifier "TEACHER-017"^^xsd:string ;
+    edu:teaches edu:COURSE-017 .
+
+edu:TEACHER-018 a edu:Teacher ;
+    rdfs:label "Викладач 018"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-003 ;
+    edu:identifier "TEACHER-018"^^xsd:string ;
+    edu:teaches edu:COURSE-018 .
+
+edu:TEACHER-019 a edu:Teacher ;
+    rdfs:label "Викладач 019"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-004 ;
+    edu:identifier "TEACHER-019"^^xsd:string ;
+    edu:teaches edu:COURSE-019 .
+
+edu:TEACHER-020 a edu:Teacher ;
+    rdfs:label "Викладач 020"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-005 ;
+    edu:identifier "TEACHER-020"^^xsd:string ;
+    edu:teaches edu:COURSE-020 .
+
+edu:TEACHER-021 a edu:Teacher ;
+    rdfs:label "Викладач 021"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-001 ;
+    edu:identifier "TEACHER-021"^^xsd:string ;
+    edu:teaches edu:COURSE-021 .
+
+edu:TEACHER-022 a edu:Teacher ;
+    rdfs:label "Викладач 022"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-002 ;
+    edu:identifier "TEACHER-022"^^xsd:string ;
+    edu:teaches edu:COURSE-022 .
+
+edu:TEACHER-023 a edu:Teacher ;
+    rdfs:label "Викладач 023"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-003 ;
+    edu:identifier "TEACHER-023"^^xsd:string ;
+    edu:teaches edu:COURSE-023 .
+
+edu:TEACHER-024 a edu:Teacher ;
+    rdfs:label "Викладач 024"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-004 ;
+    edu:identifier "TEACHER-024"^^xsd:string ;
+    edu:teaches edu:COURSE-024 .
+
+edu:TEACHER-025 a edu:Teacher ;
+    rdfs:label "Викладач 025"@uk ;
+    edu:belongsToDepartment edu:DEPARTMENT-005 ;
+    edu:identifier "TEACHER-025"^^xsd:string ;
+    edu:teaches edu:COURSE-025 .
+
+edu:assesses a owl:ObjectProperty ;
+    rdfs:label "оцінює результати"@uk ;
+    rdfs:domain edu:Assessment ;
+    rdfs:range edu:Course .
+
+edu:belongsToDepartment a owl:ObjectProperty ;
+    rdfs:label "працює на кафедрі"@uk ;
+    rdfs:domain edu:Teacher ;
+    rdfs:range edu:Department .
+
+edu:completesProject a owl:ObjectProperty ;
+    rdfs:label "виконує проєкт"@uk ;
+    rdfs:domain edu:Student ;
+    rdfs:range edu:Project .
+
+edu:developsSkill a owl:ObjectProperty ;
+    rdfs:label "розвиває навичку"@uk ;
+    rdfs:domain edu:Course ;
+    rdfs:range edu:Skill .
+
+edu:enrolledIn a owl:ObjectProperty ;
+    rdfs:label "вивчає"@uk ;
+    rdfs:domain edu:Student ;
+    rdfs:range edu:Course .
+
+edu:followsProgram a owl:ObjectProperty ;
+    rdfs:label "навчається за програмою"@uk ;
+    rdfs:domain edu:AcademicGroup ;
+    rdfs:range edu:EducationalProgram .
+
+edu:hasCompetency a owl:ObjectProperty ;
+    rdfs:label "формує компетентність"@uk ;
+    rdfs:domain edu:Course ;
+    rdfs:range edu:Competency .
+
+edu:hasPrerequisite a owl:ObjectProperty ;
+    rdfs:label "має передумову"@uk ;
+    rdfs:domain edu:Course ;
+    rdfs:range edu:Course .
+
+edu:identifier a owl:DatatypeProperty ;
+    rdfs:domain owl:Thing ;
+    rdfs:range xsd:string .
+
+edu:includesCourse a owl:ObjectProperty ;
+    rdfs:label "містить дисципліну"@uk ;
+    rdfs:domain edu:EducationalProgram ;
+    rdfs:range edu:Course .
+
+edu:interestedIn a owl:ObjectProperty ;
+    rdfs:label "цікавиться"@uk ;
+    rdfs:domain edu:Student ;
+    rdfs:range edu:Course .
+
+edu:relatedTo a owl:ObjectProperty ;
+    rdfs:label "стосується дисципліни"@uk ;
+    rdfs:domain edu:Project ;
+    rdfs:range edu:Course .
+
+edu:requiresSkill a owl:ObjectProperty ;
+    rdfs:label "потребує навички"@uk ;
+    rdfs:domain edu:Course ;
+    rdfs:range edu:Skill .
+
+edu:studiesAt a owl:ObjectProperty ;
+    rdfs:label "навчається в"@uk ;
+    rdfs:domain edu:Student ;
+    rdfs:range edu:University .
+
+edu:teaches a owl:ObjectProperty ;
+    rdfs:label "викладає"@uk ;
+    rdfs:domain edu:Teacher ;
+    rdfs:range edu:Course .
+
+edu:usesResource a owl:ObjectProperty ;
+    rdfs:label "використовує ресурс"@uk ;
+    rdfs:domain edu:Course ;
+    rdfs:range edu:LearningResource .
+
+edu:COMPETENCY-001 a edu:Competency ;
+    rdfs:label "Компетентність · Аналітика даних 1"@uk ;
+    edu:identifier "COMPETENCY-001"^^xsd:string .
+
+edu:COMPETENCY-002 a edu:Competency ;
+    rdfs:label "Компетентність · Комп’ютерні мережі 1"@uk ;
+    edu:identifier "COMPETENCY-002"^^xsd:string .
+
+edu:COMPETENCY-003 a edu:Competency ;
+    rdfs:label "Компетентність · Інженерія ПЗ 1"@uk ;
+    edu:identifier "COMPETENCY-003"^^xsd:string .
+
+edu:COMPETENCY-004 a edu:Competency ;
+    rdfs:label "Компетентність · Кібербезпека 1"@uk ;
+    edu:identifier "COMPETENCY-004"^^xsd:string .
+
+edu:COMPETENCY-005 a edu:Competency ;
+    rdfs:label "Компетентність · Робототехніка 1"@uk ;
+    edu:identifier "COMPETENCY-005"^^xsd:string .
+
+edu:COMPETENCY-006 a edu:Competency ;
+    rdfs:label "Компетентність · Аналітика даних 2"@uk ;
+    edu:identifier "COMPETENCY-006"^^xsd:string .
+
+edu:COMPETENCY-007 a edu:Competency ;
+    rdfs:label "Компетентність · Комп’ютерні мережі 2"@uk ;
+    edu:identifier "COMPETENCY-007"^^xsd:string .
+
+edu:COMPETENCY-008 a edu:Competency ;
+    rdfs:label "Компетентність · Інженерія ПЗ 2"@uk ;
+    edu:identifier "COMPETENCY-008"^^xsd:string .
+
+edu:COMPETENCY-009 a edu:Competency ;
+    rdfs:label "Компетентність · Кібербезпека 2"@uk ;
+    edu:identifier "COMPETENCY-009"^^xsd:string .
+
+edu:COMPETENCY-010 a edu:Competency ;
+    rdfs:label "Компетентність · Робототехніка 2"@uk ;
+    edu:identifier "COMPETENCY-010"^^xsd:string .
+
+edu:COMPETENCY-011 a edu:Competency ;
+    rdfs:label "Компетентність · Аналітика даних 3"@uk ;
+    edu:identifier "COMPETENCY-011"^^xsd:string .
+
+edu:COMPETENCY-012 a edu:Competency ;
+    rdfs:label "Компетентність · Комп’ютерні мережі 3"@uk ;
+    edu:identifier "COMPETENCY-012"^^xsd:string .
+
+edu:COMPETENCY-013 a edu:Competency ;
+    rdfs:label "Компетентність · Інженерія ПЗ 3"@uk ;
+    edu:identifier "COMPETENCY-013"^^xsd:string .
+
+edu:COMPETENCY-014 a edu:Competency ;
+    rdfs:label "Компетентність · Кібербезпека 3"@uk ;
+    edu:identifier "COMPETENCY-014"^^xsd:string .
+
+edu:COMPETENCY-015 a edu:Competency ;
+    rdfs:label "Компетентність · Робототехніка 3"@uk ;
+    edu:identifier "COMPETENCY-015"^^xsd:string .
+
+edu:COMPETENCY-016 a edu:Competency ;
+    rdfs:label "Компетентність · Аналітика даних 4"@uk ;
+    edu:identifier "COMPETENCY-016"^^xsd:string .
+
+edu:COMPETENCY-017 a edu:Competency ;
+    rdfs:label "Компетентність · Комп’ютерні мережі 4"@uk ;
+    edu:identifier "COMPETENCY-017"^^xsd:string .
+
+edu:COMPETENCY-018 a edu:Competency ;
+    rdfs:label "Компетентність · Інженерія ПЗ 4"@uk ;
+    edu:identifier "COMPETENCY-018"^^xsd:string .
+
+edu:COMPETENCY-019 a edu:Competency ;
+    rdfs:label "Компетентність · Кібербезпека 4"@uk ;
+    edu:identifier "COMPETENCY-019"^^xsd:string .
+
+edu:COMPETENCY-020 a edu:Competency ;
+    rdfs:label "Компетентність · Робототехніка 4"@uk ;
+    edu:identifier "COMPETENCY-020"^^xsd:string .
+
+edu:COMPETENCY-021 a edu:Competency ;
+    rdfs:label "Компетентність · Аналітика даних 5"@uk ;
+    edu:identifier "COMPETENCY-021"^^xsd:string .
+
+edu:COMPETENCY-022 a edu:Competency ;
+    rdfs:label "Компетентність · Комп’ютерні мережі 5"@uk ;
+    edu:identifier "COMPETENCY-022"^^xsd:string .
+
+edu:COMPETENCY-023 a edu:Competency ;
+    rdfs:label "Компетентність · Інженерія ПЗ 5"@uk ;
+    edu:identifier "COMPETENCY-023"^^xsd:string .
+
+edu:COMPETENCY-024 a edu:Competency ;
+    rdfs:label "Компетентність · Кібербезпека 5"@uk ;
+    edu:identifier "COMPETENCY-024"^^xsd:string .
+
+edu:COMPETENCY-025 a edu:Competency ;
+    rdfs:label "Компетентність · Робототехніка 5"@uk ;
+    edu:identifier "COMPETENCY-025"^^xsd:string .
+
+edu:COMPETENCY-026 a edu:Competency ;
+    rdfs:label "Компетентність · Аналітика даних 6"@uk ;
+    edu:identifier "COMPETENCY-026"^^xsd:string .
+
+edu:COMPETENCY-027 a edu:Competency ;
+    rdfs:label "Компетентність · Комп’ютерні мережі 6"@uk ;
+    edu:identifier "COMPETENCY-027"^^xsd:string .
+
+edu:COMPETENCY-028 a edu:Competency ;
+    rdfs:label "Компетентність · Інженерія ПЗ 6"@uk ;
+    edu:identifier "COMPETENCY-028"^^xsd:string .
+
+edu:COMPETENCY-029 a edu:Competency ;
+    rdfs:label "Компетентність · Кібербезпека 6"@uk ;
+    edu:identifier "COMPETENCY-029"^^xsd:string .
+
+edu:COMPETENCY-030 a edu:Competency ;
+    rdfs:label "Компетентність · Робототехніка 6"@uk ;
+    edu:identifier "COMPETENCY-030"^^xsd:string .
+
+edu:COMPETENCY-031 a edu:Competency ;
+    rdfs:label "Компетентність · Аналітика даних 7"@uk ;
+    edu:identifier "COMPETENCY-031"^^xsd:string .
+
+edu:COMPETENCY-032 a edu:Competency ;
+    rdfs:label "Компетентність · Комп’ютерні мережі 7"@uk ;
+    edu:identifier "COMPETENCY-032"^^xsd:string .
+
+edu:COMPETENCY-033 a edu:Competency ;
+    rdfs:label "Компетентність · Інженерія ПЗ 7"@uk ;
+    edu:identifier "COMPETENCY-033"^^xsd:string .
+
+edu:COMPETENCY-034 a edu:Competency ;
+    rdfs:label "Компетентність · Кібербезпека 7"@uk ;
+    edu:identifier "COMPETENCY-034"^^xsd:string .
+
+edu:COMPETENCY-035 a edu:Competency ;
+    rdfs:label "Компетентність · Робототехніка 7"@uk ;
+    edu:identifier "COMPETENCY-035"^^xsd:string .
+
+edu:COMPETENCY-036 a edu:Competency ;
+    rdfs:label "Компетентність · Аналітика даних 8"@uk ;
+    edu:identifier "COMPETENCY-036"^^xsd:string .
+
+edu:COMPETENCY-037 a edu:Competency ;
+    rdfs:label "Компетентність · Комп’ютерні мережі 8"@uk ;
+    edu:identifier "COMPETENCY-037"^^xsd:string .
+
+edu:COMPETENCY-038 a edu:Competency ;
+    rdfs:label "Компетентність · Інженерія ПЗ 8"@uk ;
+    edu:identifier "COMPETENCY-038"^^xsd:string .
+
+edu:COMPETENCY-039 a edu:Competency ;
+    rdfs:label "Компетентність · Кібербезпека 8"@uk ;
+    edu:identifier "COMPETENCY-039"^^xsd:string .
+
+edu:COMPETENCY-040 a edu:Competency ;
+    rdfs:label "Компетентність · Робототехніка 8"@uk ;
+    edu:identifier "COMPETENCY-040"^^xsd:string .
+
+edu:EDUCATIONALPROGRAM-004 a edu:EducationalProgram ;
+    rdfs:label "Освітня програма · Кібербезпека 1"@uk ;
+    edu:identifier "EDUCATIONALPROGRAM-004"^^xsd:string ;
+    edu:includesCourse edu:COURSE-004,
+        edu:COURSE-009,
+        edu:COURSE-014,
+        edu:COURSE-019,
+        edu:COURSE-024,
+        edu:COURSE-029,
+        edu:COURSE-034,
+        edu:COURSE-039 .
+
+edu:EDUCATIONALPROGRAM-005 a edu:EducationalProgram ;
+    rdfs:label "Освітня програма · Робототехніка 1"@uk ;
+    edu:identifier "EDUCATIONALPROGRAM-005"^^xsd:string ;
+    edu:includesCourse edu:COURSE-005,
+        edu:COURSE-010,
+        edu:COURSE-015,
+        edu:COURSE-020,
+        edu:COURSE-025,
+        edu:COURSE-030,
+        edu:COURSE-035,
+        edu:COURSE-040 .
+
+edu:LEARNINGRESOURCE-001 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 1"@uk ;
+    edu:identifier "LEARNINGRESOURCE-001"^^xsd:string .
+
+edu:LEARNINGRESOURCE-002 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 1"@uk ;
+    edu:identifier "LEARNINGRESOURCE-002"^^xsd:string .
+
+edu:LEARNINGRESOURCE-003 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 1"@uk ;
+    edu:identifier "LEARNINGRESOURCE-003"^^xsd:string .
+
+edu:LEARNINGRESOURCE-004 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 1"@uk ;
+    edu:identifier "LEARNINGRESOURCE-004"^^xsd:string .
+
+edu:LEARNINGRESOURCE-005 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 1"@uk ;
+    edu:identifier "LEARNINGRESOURCE-005"^^xsd:string .
+
+edu:LEARNINGRESOURCE-006 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 2"@uk ;
+    edu:identifier "LEARNINGRESOURCE-006"^^xsd:string .
+
+edu:LEARNINGRESOURCE-007 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 2"@uk ;
+    edu:identifier "LEARNINGRESOURCE-007"^^xsd:string .
+
+edu:LEARNINGRESOURCE-008 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 2"@uk ;
+    edu:identifier "LEARNINGRESOURCE-008"^^xsd:string .
+
+edu:LEARNINGRESOURCE-009 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 2"@uk ;
+    edu:identifier "LEARNINGRESOURCE-009"^^xsd:string .
+
+edu:LEARNINGRESOURCE-010 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 2"@uk ;
+    edu:identifier "LEARNINGRESOURCE-010"^^xsd:string .
+
+edu:LEARNINGRESOURCE-011 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 3"@uk ;
+    edu:identifier "LEARNINGRESOURCE-011"^^xsd:string .
+
+edu:LEARNINGRESOURCE-012 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 3"@uk ;
+    edu:identifier "LEARNINGRESOURCE-012"^^xsd:string .
+
+edu:LEARNINGRESOURCE-013 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 3"@uk ;
+    edu:identifier "LEARNINGRESOURCE-013"^^xsd:string .
+
+edu:LEARNINGRESOURCE-014 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 3"@uk ;
+    edu:identifier "LEARNINGRESOURCE-014"^^xsd:string .
+
+edu:LEARNINGRESOURCE-015 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 3"@uk ;
+    edu:identifier "LEARNINGRESOURCE-015"^^xsd:string .
+
+edu:LEARNINGRESOURCE-016 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 4"@uk ;
+    edu:identifier "LEARNINGRESOURCE-016"^^xsd:string .
+
+edu:LEARNINGRESOURCE-017 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 4"@uk ;
+    edu:identifier "LEARNINGRESOURCE-017"^^xsd:string .
+
+edu:LEARNINGRESOURCE-018 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 4"@uk ;
+    edu:identifier "LEARNINGRESOURCE-018"^^xsd:string .
+
+edu:LEARNINGRESOURCE-019 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 4"@uk ;
+    edu:identifier "LEARNINGRESOURCE-019"^^xsd:string .
+
+edu:LEARNINGRESOURCE-020 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 4"@uk ;
+    edu:identifier "LEARNINGRESOURCE-020"^^xsd:string .
+
+edu:LEARNINGRESOURCE-021 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 5"@uk ;
+    edu:identifier "LEARNINGRESOURCE-021"^^xsd:string .
+
+edu:LEARNINGRESOURCE-022 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 5"@uk ;
+    edu:identifier "LEARNINGRESOURCE-022"^^xsd:string .
+
+edu:LEARNINGRESOURCE-023 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 5"@uk ;
+    edu:identifier "LEARNINGRESOURCE-023"^^xsd:string .
+
+edu:LEARNINGRESOURCE-024 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 5"@uk ;
+    edu:identifier "LEARNINGRESOURCE-024"^^xsd:string .
+
+edu:LEARNINGRESOURCE-025 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 5"@uk ;
+    edu:identifier "LEARNINGRESOURCE-025"^^xsd:string .
+
+edu:LEARNINGRESOURCE-026 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 6"@uk ;
+    edu:identifier "LEARNINGRESOURCE-026"^^xsd:string .
+
+edu:LEARNINGRESOURCE-027 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 6"@uk ;
+    edu:identifier "LEARNINGRESOURCE-027"^^xsd:string .
+
+edu:LEARNINGRESOURCE-028 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 6"@uk ;
+    edu:identifier "LEARNINGRESOURCE-028"^^xsd:string .
+
+edu:LEARNINGRESOURCE-029 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 6"@uk ;
+    edu:identifier "LEARNINGRESOURCE-029"^^xsd:string .
+
+edu:LEARNINGRESOURCE-030 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 6"@uk ;
+    edu:identifier "LEARNINGRESOURCE-030"^^xsd:string .
+
+edu:LEARNINGRESOURCE-031 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 7"@uk ;
+    edu:identifier "LEARNINGRESOURCE-031"^^xsd:string .
+
+edu:LEARNINGRESOURCE-032 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 7"@uk ;
+    edu:identifier "LEARNINGRESOURCE-032"^^xsd:string .
+
+edu:LEARNINGRESOURCE-033 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 7"@uk ;
+    edu:identifier "LEARNINGRESOURCE-033"^^xsd:string .
+
+edu:LEARNINGRESOURCE-034 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 7"@uk ;
+    edu:identifier "LEARNINGRESOURCE-034"^^xsd:string .
+
+edu:LEARNINGRESOURCE-035 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 7"@uk ;
+    edu:identifier "LEARNINGRESOURCE-035"^^xsd:string .
+
+edu:LEARNINGRESOURCE-036 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 8"@uk ;
+    edu:identifier "LEARNINGRESOURCE-036"^^xsd:string .
+
+edu:LEARNINGRESOURCE-037 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 8"@uk ;
+    edu:identifier "LEARNINGRESOURCE-037"^^xsd:string .
+
+edu:LEARNINGRESOURCE-038 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 8"@uk ;
+    edu:identifier "LEARNINGRESOURCE-038"^^xsd:string .
+
+edu:LEARNINGRESOURCE-039 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 8"@uk ;
+    edu:identifier "LEARNINGRESOURCE-039"^^xsd:string .
+
+edu:LEARNINGRESOURCE-040 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 8"@uk ;
+    edu:identifier "LEARNINGRESOURCE-040"^^xsd:string .
+
+edu:LEARNINGRESOURCE-041 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 9"@uk ;
+    edu:identifier "LEARNINGRESOURCE-041"^^xsd:string .
+
+edu:LEARNINGRESOURCE-042 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 9"@uk ;
+    edu:identifier "LEARNINGRESOURCE-042"^^xsd:string .
+
+edu:LEARNINGRESOURCE-043 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 9"@uk ;
+    edu:identifier "LEARNINGRESOURCE-043"^^xsd:string .
+
+edu:LEARNINGRESOURCE-044 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 9"@uk ;
+    edu:identifier "LEARNINGRESOURCE-044"^^xsd:string .
+
+edu:LEARNINGRESOURCE-045 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 9"@uk ;
+    edu:identifier "LEARNINGRESOURCE-045"^^xsd:string .
+
+edu:LEARNINGRESOURCE-046 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 10"@uk ;
+    edu:identifier "LEARNINGRESOURCE-046"^^xsd:string .
+
+edu:LEARNINGRESOURCE-047 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 10"@uk ;
+    edu:identifier "LEARNINGRESOURCE-047"^^xsd:string .
+
+edu:LEARNINGRESOURCE-048 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 10"@uk ;
+    edu:identifier "LEARNINGRESOURCE-048"^^xsd:string .
+
+edu:LEARNINGRESOURCE-049 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 10"@uk ;
+    edu:identifier "LEARNINGRESOURCE-049"^^xsd:string .
+
+edu:LEARNINGRESOURCE-050 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 10"@uk ;
+    edu:identifier "LEARNINGRESOURCE-050"^^xsd:string .
+
+edu:LEARNINGRESOURCE-051 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 11"@uk ;
+    edu:identifier "LEARNINGRESOURCE-051"^^xsd:string .
+
+edu:LEARNINGRESOURCE-052 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 11"@uk ;
+    edu:identifier "LEARNINGRESOURCE-052"^^xsd:string .
+
+edu:LEARNINGRESOURCE-053 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 11"@uk ;
+    edu:identifier "LEARNINGRESOURCE-053"^^xsd:string .
+
+edu:LEARNINGRESOURCE-054 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 11"@uk ;
+    edu:identifier "LEARNINGRESOURCE-054"^^xsd:string .
+
+edu:LEARNINGRESOURCE-055 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 11"@uk ;
+    edu:identifier "LEARNINGRESOURCE-055"^^xsd:string .
+
+edu:LEARNINGRESOURCE-056 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 12"@uk ;
+    edu:identifier "LEARNINGRESOURCE-056"^^xsd:string .
+
+edu:LEARNINGRESOURCE-057 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 12"@uk ;
+    edu:identifier "LEARNINGRESOURCE-057"^^xsd:string .
+
+edu:LEARNINGRESOURCE-058 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 12"@uk ;
+    edu:identifier "LEARNINGRESOURCE-058"^^xsd:string .
+
+edu:LEARNINGRESOURCE-059 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 12"@uk ;
+    edu:identifier "LEARNINGRESOURCE-059"^^xsd:string .
+
+edu:LEARNINGRESOURCE-060 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 12"@uk ;
+    edu:identifier "LEARNINGRESOURCE-060"^^xsd:string .
+
+edu:LEARNINGRESOURCE-061 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 13"@uk ;
+    edu:identifier "LEARNINGRESOURCE-061"^^xsd:string .
+
+edu:LEARNINGRESOURCE-062 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 13"@uk ;
+    edu:identifier "LEARNINGRESOURCE-062"^^xsd:string .
+
+edu:LEARNINGRESOURCE-063 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 13"@uk ;
+    edu:identifier "LEARNINGRESOURCE-063"^^xsd:string .
+
+edu:LEARNINGRESOURCE-064 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 13"@uk ;
+    edu:identifier "LEARNINGRESOURCE-064"^^xsd:string .
+
+edu:LEARNINGRESOURCE-065 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 13"@uk ;
+    edu:identifier "LEARNINGRESOURCE-065"^^xsd:string .
+
+edu:LEARNINGRESOURCE-066 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 14"@uk ;
+    edu:identifier "LEARNINGRESOURCE-066"^^xsd:string .
+
+edu:LEARNINGRESOURCE-067 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 14"@uk ;
+    edu:identifier "LEARNINGRESOURCE-067"^^xsd:string .
+
+edu:LEARNINGRESOURCE-068 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 14"@uk ;
+    edu:identifier "LEARNINGRESOURCE-068"^^xsd:string .
+
+edu:LEARNINGRESOURCE-069 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 14"@uk ;
+    edu:identifier "LEARNINGRESOURCE-069"^^xsd:string .
+
+edu:LEARNINGRESOURCE-070 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 14"@uk ;
+    edu:identifier "LEARNINGRESOURCE-070"^^xsd:string .
+
+edu:LEARNINGRESOURCE-071 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 15"@uk ;
+    edu:identifier "LEARNINGRESOURCE-071"^^xsd:string .
+
+edu:LEARNINGRESOURCE-072 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 15"@uk ;
+    edu:identifier "LEARNINGRESOURCE-072"^^xsd:string .
+
+edu:LEARNINGRESOURCE-073 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 15"@uk ;
+    edu:identifier "LEARNINGRESOURCE-073"^^xsd:string .
+
+edu:LEARNINGRESOURCE-074 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 15"@uk ;
+    edu:identifier "LEARNINGRESOURCE-074"^^xsd:string .
+
+edu:LEARNINGRESOURCE-075 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 15"@uk ;
+    edu:identifier "LEARNINGRESOURCE-075"^^xsd:string .
+
+edu:LEARNINGRESOURCE-076 a edu:LearningResource ;
+    rdfs:label "Ресурс · Аналітика даних 16"@uk ;
+    edu:identifier "LEARNINGRESOURCE-076"^^xsd:string .
+
+edu:LEARNINGRESOURCE-077 a edu:LearningResource ;
+    rdfs:label "Ресурс · Комп’ютерні мережі 16"@uk ;
+    edu:identifier "LEARNINGRESOURCE-077"^^xsd:string .
+
+edu:LEARNINGRESOURCE-078 a edu:LearningResource ;
+    rdfs:label "Ресурс · Інженерія ПЗ 16"@uk ;
+    edu:identifier "LEARNINGRESOURCE-078"^^xsd:string .
+
+edu:LEARNINGRESOURCE-079 a edu:LearningResource ;
+    rdfs:label "Ресурс · Кібербезпека 16"@uk ;
+    edu:identifier "LEARNINGRESOURCE-079"^^xsd:string .
+
+edu:LEARNINGRESOURCE-080 a edu:LearningResource ;
+    rdfs:label "Ресурс · Робототехніка 16"@uk ;
+    edu:identifier "LEARNINGRESOURCE-080"^^xsd:string .
+
+edu:SKILL-001 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 1"@uk ;
+    edu:identifier "SKILL-001"^^xsd:string .
+
+edu:SKILL-002 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 1"@uk ;
+    edu:identifier "SKILL-002"^^xsd:string .
+
+edu:SKILL-003 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 1"@uk ;
+    edu:identifier "SKILL-003"^^xsd:string .
+
+edu:SKILL-004 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 1"@uk ;
+    edu:identifier "SKILL-004"^^xsd:string .
+
+edu:SKILL-005 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 1"@uk ;
+    edu:identifier "SKILL-005"^^xsd:string .
+
+edu:SKILL-056 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 12"@uk ;
+    edu:identifier "SKILL-056"^^xsd:string .
+
+edu:SKILL-057 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 12"@uk ;
+    edu:identifier "SKILL-057"^^xsd:string .
+
+edu:SKILL-058 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 12"@uk ;
+    edu:identifier "SKILL-058"^^xsd:string .
+
+edu:SKILL-059 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 12"@uk ;
+    edu:identifier "SKILL-059"^^xsd:string .
+
+edu:SKILL-060 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 12"@uk ;
+    edu:identifier "SKILL-060"^^xsd:string .
+
+edu:belongsToGroup a owl:ObjectProperty ;
+    rdfs:label "належить до групи"@uk ;
+    rdfs:domain edu:Student ;
+    rdfs:range edu:AcademicGroup .
+
+edu:EDUCATIONALPROGRAM-001 a edu:EducationalProgram ;
+    rdfs:label "Освітня програма · Аналітика даних 1"@uk ;
+    edu:identifier "EDUCATIONALPROGRAM-001"^^xsd:string ;
+    edu:includesCourse edu:COURSE-001,
+        edu:COURSE-006,
+        edu:COURSE-011,
+        edu:COURSE-016,
+        edu:COURSE-021,
+        edu:COURSE-026,
+        edu:COURSE-031,
+        edu:COURSE-036 .
+
+edu:EDUCATIONALPROGRAM-002 a edu:EducationalProgram ;
+    rdfs:label "Освітня програма · Комп’ютерні мережі 1"@uk ;
+    edu:identifier "EDUCATIONALPROGRAM-002"^^xsd:string ;
+    edu:includesCourse edu:COURSE-002,
+        edu:COURSE-007,
+        edu:COURSE-012,
+        edu:COURSE-017,
+        edu:COURSE-022,
+        edu:COURSE-027,
+        edu:COURSE-032,
+        edu:COURSE-037 .
+
+edu:EDUCATIONALPROGRAM-003 a edu:EducationalProgram ;
+    rdfs:label "Освітня програма · Інженерія ПЗ 1"@uk ;
+    edu:identifier "EDUCATIONALPROGRAM-003"^^xsd:string ;
+    edu:includesCourse edu:COURSE-003,
+        edu:COURSE-008,
+        edu:COURSE-013,
+        edu:COURSE-018,
+        edu:COURSE-023,
+        edu:COURSE-028,
+        edu:COURSE-033,
+        edu:COURSE-038 .
+
+edu:PROJECT-001 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 1"@uk ;
+    edu:identifier "PROJECT-001"^^xsd:string ;
+    edu:relatedTo edu:COURSE-001 .
+
+edu:PROJECT-002 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 1"@uk ;
+    edu:identifier "PROJECT-002"^^xsd:string ;
+    edu:relatedTo edu:COURSE-002 .
+
+edu:PROJECT-003 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 1"@uk ;
+    edu:identifier "PROJECT-003"^^xsd:string ;
+    edu:relatedTo edu:COURSE-003 .
+
+edu:PROJECT-004 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 1"@uk ;
+    edu:identifier "PROJECT-004"^^xsd:string ;
+    edu:relatedTo edu:COURSE-004 .
+
+edu:PROJECT-005 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 1"@uk ;
+    edu:identifier "PROJECT-005"^^xsd:string ;
+    edu:relatedTo edu:COURSE-005 .
+
+edu:PROJECT-006 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 2"@uk ;
+    edu:identifier "PROJECT-006"^^xsd:string ;
+    edu:relatedTo edu:COURSE-006 .
+
+edu:PROJECT-007 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 2"@uk ;
+    edu:identifier "PROJECT-007"^^xsd:string ;
+    edu:relatedTo edu:COURSE-007 .
+
+edu:PROJECT-008 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 2"@uk ;
+    edu:identifier "PROJECT-008"^^xsd:string ;
+    edu:relatedTo edu:COURSE-008 .
+
+edu:PROJECT-009 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 2"@uk ;
+    edu:identifier "PROJECT-009"^^xsd:string ;
+    edu:relatedTo edu:COURSE-009 .
+
+edu:PROJECT-010 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 2"@uk ;
+    edu:identifier "PROJECT-010"^^xsd:string ;
+    edu:relatedTo edu:COURSE-010 .
+
+edu:PROJECT-011 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 3"@uk ;
+    edu:identifier "PROJECT-011"^^xsd:string ;
+    edu:relatedTo edu:COURSE-011 .
+
+edu:PROJECT-012 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 3"@uk ;
+    edu:identifier "PROJECT-012"^^xsd:string ;
+    edu:relatedTo edu:COURSE-012 .
+
+edu:PROJECT-013 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 3"@uk ;
+    edu:identifier "PROJECT-013"^^xsd:string ;
+    edu:relatedTo edu:COURSE-013 .
+
+edu:PROJECT-014 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 3"@uk ;
+    edu:identifier "PROJECT-014"^^xsd:string ;
+    edu:relatedTo edu:COURSE-014 .
+
+edu:PROJECT-015 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 3"@uk ;
+    edu:identifier "PROJECT-015"^^xsd:string ;
+    edu:relatedTo edu:COURSE-015 .
+
+edu:PROJECT-016 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 4"@uk ;
+    edu:identifier "PROJECT-016"^^xsd:string ;
+    edu:relatedTo edu:COURSE-016 .
+
+edu:PROJECT-017 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 4"@uk ;
+    edu:identifier "PROJECT-017"^^xsd:string ;
+    edu:relatedTo edu:COURSE-017 .
+
+edu:PROJECT-018 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 4"@uk ;
+    edu:identifier "PROJECT-018"^^xsd:string ;
+    edu:relatedTo edu:COURSE-018 .
+
+edu:PROJECT-019 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 4"@uk ;
+    edu:identifier "PROJECT-019"^^xsd:string ;
+    edu:relatedTo edu:COURSE-019 .
+
+edu:PROJECT-020 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 4"@uk ;
+    edu:identifier "PROJECT-020"^^xsd:string ;
+    edu:relatedTo edu:COURSE-020 .
+
+edu:PROJECT-021 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 5"@uk ;
+    edu:identifier "PROJECT-021"^^xsd:string ;
+    edu:relatedTo edu:COURSE-021 .
+
+edu:PROJECT-022 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 5"@uk ;
+    edu:identifier "PROJECT-022"^^xsd:string ;
+    edu:relatedTo edu:COURSE-022 .
+
+edu:PROJECT-023 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 5"@uk ;
+    edu:identifier "PROJECT-023"^^xsd:string ;
+    edu:relatedTo edu:COURSE-023 .
+
+edu:PROJECT-024 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 5"@uk ;
+    edu:identifier "PROJECT-024"^^xsd:string ;
+    edu:relatedTo edu:COURSE-024 .
+
+edu:PROJECT-025 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 5"@uk ;
+    edu:identifier "PROJECT-025"^^xsd:string ;
+    edu:relatedTo edu:COURSE-025 .
+
+edu:PROJECT-026 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 6"@uk ;
+    edu:identifier "PROJECT-026"^^xsd:string ;
+    edu:relatedTo edu:COURSE-026 .
+
+edu:PROJECT-027 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 6"@uk ;
+    edu:identifier "PROJECT-027"^^xsd:string ;
+    edu:relatedTo edu:COURSE-027 .
+
+edu:PROJECT-028 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 6"@uk ;
+    edu:identifier "PROJECT-028"^^xsd:string ;
+    edu:relatedTo edu:COURSE-028 .
+
+edu:PROJECT-029 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 6"@uk ;
+    edu:identifier "PROJECT-029"^^xsd:string ;
+    edu:relatedTo edu:COURSE-029 .
+
+edu:PROJECT-030 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 6"@uk ;
+    edu:identifier "PROJECT-030"^^xsd:string ;
+    edu:relatedTo edu:COURSE-030 .
+
+edu:PROJECT-031 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 7"@uk ;
+    edu:identifier "PROJECT-031"^^xsd:string ;
+    edu:relatedTo edu:COURSE-031 .
+
+edu:PROJECT-032 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 7"@uk ;
+    edu:identifier "PROJECT-032"^^xsd:string ;
+    edu:relatedTo edu:COURSE-032 .
+
+edu:PROJECT-033 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 7"@uk ;
+    edu:identifier "PROJECT-033"^^xsd:string ;
+    edu:relatedTo edu:COURSE-033 .
+
+edu:PROJECT-034 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 7"@uk ;
+    edu:identifier "PROJECT-034"^^xsd:string ;
+    edu:relatedTo edu:COURSE-034 .
+
+edu:PROJECT-035 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 7"@uk ;
+    edu:identifier "PROJECT-035"^^xsd:string ;
+    edu:relatedTo edu:COURSE-035 .
+
+edu:PROJECT-036 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 8"@uk ;
+    edu:identifier "PROJECT-036"^^xsd:string ;
+    edu:relatedTo edu:COURSE-036 .
+
+edu:PROJECT-037 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 8"@uk ;
+    edu:identifier "PROJECT-037"^^xsd:string ;
+    edu:relatedTo edu:COURSE-037 .
+
+edu:PROJECT-038 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 8"@uk ;
+    edu:identifier "PROJECT-038"^^xsd:string ;
+    edu:relatedTo edu:COURSE-038 .
+
+edu:PROJECT-039 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 8"@uk ;
+    edu:identifier "PROJECT-039"^^xsd:string ;
+    edu:relatedTo edu:COURSE-039 .
+
+edu:PROJECT-040 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 8"@uk ;
+    edu:identifier "PROJECT-040"^^xsd:string ;
+    edu:relatedTo edu:COURSE-040 .
+
+edu:PROJECT-041 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 9"@uk ;
+    edu:identifier "PROJECT-041"^^xsd:string ;
+    edu:relatedTo edu:COURSE-001 .
+
+edu:PROJECT-042 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 9"@uk ;
+    edu:identifier "PROJECT-042"^^xsd:string ;
+    edu:relatedTo edu:COURSE-002 .
+
+edu:PROJECT-043 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 9"@uk ;
+    edu:identifier "PROJECT-043"^^xsd:string ;
+    edu:relatedTo edu:COURSE-003 .
+
+edu:PROJECT-044 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 9"@uk ;
+    edu:identifier "PROJECT-044"^^xsd:string ;
+    edu:relatedTo edu:COURSE-004 .
+
+edu:PROJECT-045 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 9"@uk ;
+    edu:identifier "PROJECT-045"^^xsd:string ;
+    edu:relatedTo edu:COURSE-005 .
+
+edu:PROJECT-046 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 10"@uk ;
+    edu:identifier "PROJECT-046"^^xsd:string ;
+    edu:relatedTo edu:COURSE-006 .
+
+edu:PROJECT-047 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 10"@uk ;
+    edu:identifier "PROJECT-047"^^xsd:string ;
+    edu:relatedTo edu:COURSE-007 .
+
+edu:PROJECT-048 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 10"@uk ;
+    edu:identifier "PROJECT-048"^^xsd:string ;
+    edu:relatedTo edu:COURSE-008 .
+
+edu:PROJECT-049 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 10"@uk ;
+    edu:identifier "PROJECT-049"^^xsd:string ;
+    edu:relatedTo edu:COURSE-009 .
+
+edu:PROJECT-050 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 10"@uk ;
+    edu:identifier "PROJECT-050"^^xsd:string ;
+    edu:relatedTo edu:COURSE-010 .
+
+edu:PROJECT-051 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 11"@uk ;
+    edu:identifier "PROJECT-051"^^xsd:string ;
+    edu:relatedTo edu:COURSE-011 .
+
+edu:PROJECT-052 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 11"@uk ;
+    edu:identifier "PROJECT-052"^^xsd:string ;
+    edu:relatedTo edu:COURSE-012 .
+
+edu:PROJECT-053 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 11"@uk ;
+    edu:identifier "PROJECT-053"^^xsd:string ;
+    edu:relatedTo edu:COURSE-013 .
+
+edu:PROJECT-054 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 11"@uk ;
+    edu:identifier "PROJECT-054"^^xsd:string ;
+    edu:relatedTo edu:COURSE-014 .
+
+edu:PROJECT-055 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 11"@uk ;
+    edu:identifier "PROJECT-055"^^xsd:string ;
+    edu:relatedTo edu:COURSE-015 .
+
+edu:PROJECT-056 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 12"@uk ;
+    edu:identifier "PROJECT-056"^^xsd:string ;
+    edu:relatedTo edu:COURSE-016 .
+
+edu:PROJECT-057 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 12"@uk ;
+    edu:identifier "PROJECT-057"^^xsd:string ;
+    edu:relatedTo edu:COURSE-017 .
+
+edu:PROJECT-058 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 12"@uk ;
+    edu:identifier "PROJECT-058"^^xsd:string ;
+    edu:relatedTo edu:COURSE-018 .
+
+edu:PROJECT-059 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 12"@uk ;
+    edu:identifier "PROJECT-059"^^xsd:string ;
+    edu:relatedTo edu:COURSE-019 .
+
+edu:PROJECT-060 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 12"@uk ;
+    edu:identifier "PROJECT-060"^^xsd:string ;
+    edu:relatedTo edu:COURSE-020 .
+
+edu:PROJECT-061 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 13"@uk ;
+    edu:identifier "PROJECT-061"^^xsd:string ;
+    edu:relatedTo edu:COURSE-021 .
+
+edu:PROJECT-062 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 13"@uk ;
+    edu:identifier "PROJECT-062"^^xsd:string ;
+    edu:relatedTo edu:COURSE-022 .
+
+edu:PROJECT-063 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 13"@uk ;
+    edu:identifier "PROJECT-063"^^xsd:string ;
+    edu:relatedTo edu:COURSE-023 .
+
+edu:PROJECT-064 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 13"@uk ;
+    edu:identifier "PROJECT-064"^^xsd:string ;
+    edu:relatedTo edu:COURSE-024 .
+
+edu:PROJECT-065 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 13"@uk ;
+    edu:identifier "PROJECT-065"^^xsd:string ;
+    edu:relatedTo edu:COURSE-025 .
+
+edu:PROJECT-066 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 14"@uk ;
+    edu:identifier "PROJECT-066"^^xsd:string ;
+    edu:relatedTo edu:COURSE-026 .
+
+edu:PROJECT-067 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 14"@uk ;
+    edu:identifier "PROJECT-067"^^xsd:string ;
+    edu:relatedTo edu:COURSE-027 .
+
+edu:PROJECT-068 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 14"@uk ;
+    edu:identifier "PROJECT-068"^^xsd:string ;
+    edu:relatedTo edu:COURSE-028 .
+
+edu:PROJECT-069 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 14"@uk ;
+    edu:identifier "PROJECT-069"^^xsd:string ;
+    edu:relatedTo edu:COURSE-029 .
+
+edu:PROJECT-070 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 14"@uk ;
+    edu:identifier "PROJECT-070"^^xsd:string ;
+    edu:relatedTo edu:COURSE-030 .
+
+edu:PROJECT-071 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 15"@uk ;
+    edu:identifier "PROJECT-071"^^xsd:string ;
+    edu:relatedTo edu:COURSE-031 .
+
+edu:PROJECT-072 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 15"@uk ;
+    edu:identifier "PROJECT-072"^^xsd:string ;
+    edu:relatedTo edu:COURSE-032 .
+
+edu:PROJECT-073 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 15"@uk ;
+    edu:identifier "PROJECT-073"^^xsd:string ;
+    edu:relatedTo edu:COURSE-033 .
+
+edu:PROJECT-074 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 15"@uk ;
+    edu:identifier "PROJECT-074"^^xsd:string ;
+    edu:relatedTo edu:COURSE-034 .
+
+edu:PROJECT-075 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 15"@uk ;
+    edu:identifier "PROJECT-075"^^xsd:string ;
+    edu:relatedTo edu:COURSE-035 .
+
+edu:PROJECT-076 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 16"@uk ;
+    edu:identifier "PROJECT-076"^^xsd:string ;
+    edu:relatedTo edu:COURSE-036 .
+
+edu:PROJECT-077 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 16"@uk ;
+    edu:identifier "PROJECT-077"^^xsd:string ;
+    edu:relatedTo edu:COURSE-037 .
+
+edu:PROJECT-078 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 16"@uk ;
+    edu:identifier "PROJECT-078"^^xsd:string ;
+    edu:relatedTo edu:COURSE-038 .
+
+edu:PROJECT-079 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 16"@uk ;
+    edu:identifier "PROJECT-079"^^xsd:string ;
+    edu:relatedTo edu:COURSE-039 .
+
+edu:PROJECT-080 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 16"@uk ;
+    edu:identifier "PROJECT-080"^^xsd:string ;
+    edu:relatedTo edu:COURSE-040 .
+
+edu:PROJECT-081 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 17"@uk ;
+    edu:identifier "PROJECT-081"^^xsd:string ;
+    edu:relatedTo edu:COURSE-001 .
+
+edu:PROJECT-082 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 17"@uk ;
+    edu:identifier "PROJECT-082"^^xsd:string ;
+    edu:relatedTo edu:COURSE-002 .
+
+edu:PROJECT-083 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 17"@uk ;
+    edu:identifier "PROJECT-083"^^xsd:string ;
+    edu:relatedTo edu:COURSE-003 .
+
+edu:PROJECT-084 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 17"@uk ;
+    edu:identifier "PROJECT-084"^^xsd:string ;
+    edu:relatedTo edu:COURSE-004 .
+
+edu:PROJECT-085 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 17"@uk ;
+    edu:identifier "PROJECT-085"^^xsd:string ;
+    edu:relatedTo edu:COURSE-005 .
+
+edu:PROJECT-086 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 18"@uk ;
+    edu:identifier "PROJECT-086"^^xsd:string ;
+    edu:relatedTo edu:COURSE-006 .
+
+edu:PROJECT-087 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 18"@uk ;
+    edu:identifier "PROJECT-087"^^xsd:string ;
+    edu:relatedTo edu:COURSE-007 .
+
+edu:PROJECT-088 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 18"@uk ;
+    edu:identifier "PROJECT-088"^^xsd:string ;
+    edu:relatedTo edu:COURSE-008 .
+
+edu:PROJECT-089 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 18"@uk ;
+    edu:identifier "PROJECT-089"^^xsd:string ;
+    edu:relatedTo edu:COURSE-009 .
+
+edu:PROJECT-090 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 18"@uk ;
+    edu:identifier "PROJECT-090"^^xsd:string ;
+    edu:relatedTo edu:COURSE-010 .
+
+edu:PROJECT-091 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 19"@uk ;
+    edu:identifier "PROJECT-091"^^xsd:string ;
+    edu:relatedTo edu:COURSE-011 .
+
+edu:PROJECT-092 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 19"@uk ;
+    edu:identifier "PROJECT-092"^^xsd:string ;
+    edu:relatedTo edu:COURSE-012 .
+
+edu:PROJECT-093 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 19"@uk ;
+    edu:identifier "PROJECT-093"^^xsd:string ;
+    edu:relatedTo edu:COURSE-013 .
+
+edu:PROJECT-094 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 19"@uk ;
+    edu:identifier "PROJECT-094"^^xsd:string ;
+    edu:relatedTo edu:COURSE-014 .
+
+edu:PROJECT-095 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 19"@uk ;
+    edu:identifier "PROJECT-095"^^xsd:string ;
+    edu:relatedTo edu:COURSE-015 .
+
+edu:PROJECT-096 a edu:Project ;
+    rdfs:label "Проєкт · Аналітика даних 20"@uk ;
+    edu:identifier "PROJECT-096"^^xsd:string ;
+    edu:relatedTo edu:COURSE-016 .
+
+edu:PROJECT-097 a edu:Project ;
+    rdfs:label "Проєкт · Комп’ютерні мережі 20"@uk ;
+    edu:identifier "PROJECT-097"^^xsd:string ;
+    edu:relatedTo edu:COURSE-017 .
+
+edu:PROJECT-098 a edu:Project ;
+    rdfs:label "Проєкт · Інженерія ПЗ 20"@uk ;
+    edu:identifier "PROJECT-098"^^xsd:string ;
+    edu:relatedTo edu:COURSE-018 .
+
+edu:PROJECT-099 a edu:Project ;
+    rdfs:label "Проєкт · Кібербезпека 20"@uk ;
+    edu:identifier "PROJECT-099"^^xsd:string ;
+    edu:relatedTo edu:COURSE-019 .
+
+edu:PROJECT-100 a edu:Project ;
+    rdfs:label "Проєкт · Робототехніка 20"@uk ;
+    edu:identifier "PROJECT-100"^^xsd:string ;
+    edu:relatedTo edu:COURSE-020 .
+
+edu:Person a owl:Class ;
+    rdfs:label "Особа"@uk .
+
+edu:SKILL-006 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 2"@uk ;
+    edu:identifier "SKILL-006"^^xsd:string .
+
+edu:SKILL-007 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 2"@uk ;
+    edu:identifier "SKILL-007"^^xsd:string .
+
+edu:SKILL-008 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 2"@uk ;
+    edu:identifier "SKILL-008"^^xsd:string .
+
+edu:SKILL-009 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 2"@uk ;
+    edu:identifier "SKILL-009"^^xsd:string .
+
+edu:SKILL-010 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 2"@uk ;
+    edu:identifier "SKILL-010"^^xsd:string .
+
+edu:SKILL-011 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 3"@uk ;
+    edu:identifier "SKILL-011"^^xsd:string .
+
+edu:SKILL-012 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 3"@uk ;
+    edu:identifier "SKILL-012"^^xsd:string .
+
+edu:SKILL-013 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 3"@uk ;
+    edu:identifier "SKILL-013"^^xsd:string .
+
+edu:SKILL-014 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 3"@uk ;
+    edu:identifier "SKILL-014"^^xsd:string .
+
+edu:SKILL-015 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 3"@uk ;
+    edu:identifier "SKILL-015"^^xsd:string .
+
+edu:SKILL-046 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 10"@uk ;
+    edu:identifier "SKILL-046"^^xsd:string .
+
+edu:SKILL-047 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 10"@uk ;
+    edu:identifier "SKILL-047"^^xsd:string .
+
+edu:SKILL-048 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 10"@uk ;
+    edu:identifier "SKILL-048"^^xsd:string .
+
+edu:SKILL-049 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 10"@uk ;
+    edu:identifier "SKILL-049"^^xsd:string .
+
+edu:SKILL-050 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 10"@uk ;
+    edu:identifier "SKILL-050"^^xsd:string .
+
+edu:SKILL-051 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 11"@uk ;
+    edu:identifier "SKILL-051"^^xsd:string .
+
+edu:SKILL-052 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 11"@uk ;
+    edu:identifier "SKILL-052"^^xsd:string .
+
+edu:SKILL-053 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 11"@uk ;
+    edu:identifier "SKILL-053"^^xsd:string .
+
+edu:SKILL-054 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 11"@uk ;
+    edu:identifier "SKILL-054"^^xsd:string .
+
+edu:SKILL-055 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 11"@uk ;
+    edu:identifier "SKILL-055"^^xsd:string .
+
+edu:University a owl:Class ;
+    rdfs:label "Університет"@uk .
+
+edu:SKILL-016 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 4"@uk ;
+    edu:identifier "SKILL-016"^^xsd:string .
+
+edu:SKILL-017 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 4"@uk ;
+    edu:identifier "SKILL-017"^^xsd:string .
+
+edu:SKILL-018 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 4"@uk ;
+    edu:identifier "SKILL-018"^^xsd:string .
+
+edu:SKILL-019 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 4"@uk ;
+    edu:identifier "SKILL-019"^^xsd:string .
+
+edu:SKILL-020 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 4"@uk ;
+    edu:identifier "SKILL-020"^^xsd:string .
+
+edu:SKILL-041 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 9"@uk ;
+    edu:identifier "SKILL-041"^^xsd:string .
+
+edu:SKILL-042 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 9"@uk ;
+    edu:identifier "SKILL-042"^^xsd:string .
+
+edu:SKILL-043 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 9"@uk ;
+    edu:identifier "SKILL-043"^^xsd:string .
+
+edu:SKILL-044 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 9"@uk ;
+    edu:identifier "SKILL-044"^^xsd:string .
+
+edu:SKILL-045 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 9"@uk ;
+    edu:identifier "SKILL-045"^^xsd:string .
+
+edu:SKILL-021 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 5"@uk ;
+    edu:identifier "SKILL-021"^^xsd:string .
+
+edu:SKILL-022 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 5"@uk ;
+    edu:identifier "SKILL-022"^^xsd:string .
+
+edu:SKILL-023 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 5"@uk ;
+    edu:identifier "SKILL-023"^^xsd:string .
+
+edu:SKILL-024 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 5"@uk ;
+    edu:identifier "SKILL-024"^^xsd:string .
+
+edu:SKILL-025 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 5"@uk ;
+    edu:identifier "SKILL-025"^^xsd:string .
+
+edu:SKILL-026 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 6"@uk ;
+    edu:identifier "SKILL-026"^^xsd:string .
+
+edu:SKILL-027 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 6"@uk ;
+    edu:identifier "SKILL-027"^^xsd:string .
+
+edu:SKILL-028 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 6"@uk ;
+    edu:identifier "SKILL-028"^^xsd:string .
+
+edu:SKILL-029 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 6"@uk ;
+    edu:identifier "SKILL-029"^^xsd:string .
+
+edu:SKILL-030 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 6"@uk ;
+    edu:identifier "SKILL-030"^^xsd:string .
+
+edu:SKILL-031 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 7"@uk ;
+    edu:identifier "SKILL-031"^^xsd:string .
+
+edu:SKILL-032 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 7"@uk ;
+    edu:identifier "SKILL-032"^^xsd:string .
+
+edu:SKILL-033 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 7"@uk ;
+    edu:identifier "SKILL-033"^^xsd:string .
+
+edu:SKILL-034 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 7"@uk ;
+    edu:identifier "SKILL-034"^^xsd:string .
+
+edu:SKILL-035 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 7"@uk ;
+    edu:identifier "SKILL-035"^^xsd:string .
+
+edu:SKILL-036 a edu:Skill ;
+    rdfs:label "Навичка · Аналітика даних 8"@uk ;
+    edu:identifier "SKILL-036"^^xsd:string .
+
+edu:SKILL-037 a edu:Skill ;
+    rdfs:label "Навичка · Комп’ютерні мережі 8"@uk ;
+    edu:identifier "SKILL-037"^^xsd:string .
+
+edu:SKILL-038 a edu:Skill ;
+    rdfs:label "Навичка · Інженерія ПЗ 8"@uk ;
+    edu:identifier "SKILL-038"^^xsd:string .
+
+edu:SKILL-039 a edu:Skill ;
+    rdfs:label "Навичка · Кібербезпека 8"@uk ;
+    edu:identifier "SKILL-039"^^xsd:string .
+
+edu:SKILL-040 a edu:Skill ;
+    rdfs:label "Навичка · Робототехніка 8"@uk ;
+    edu:identifier "SKILL-040"^^xsd:string .
+
+edu:DEPARTMENT-001 a edu:Department ;
+    rdfs:label "Кафедра · Аналітика даних 1"@uk ;
+    edu:identifier "DEPARTMENT-001"^^xsd:string .
+
+edu:DEPARTMENT-002 a edu:Department ;
+    rdfs:label "Кафедра · Комп’ютерні мережі 1"@uk ;
+    edu:identifier "DEPARTMENT-002"^^xsd:string .
+
+edu:DEPARTMENT-003 a edu:Department ;
+    rdfs:label "Кафедра · Інженерія ПЗ 1"@uk ;
+    edu:identifier "DEPARTMENT-003"^^xsd:string .
+
+edu:DEPARTMENT-004 a edu:Department ;
+    rdfs:label "Кафедра · Кібербезпека 1"@uk ;
+    edu:identifier "DEPARTMENT-004"^^xsd:string .
+
+edu:DEPARTMENT-005 a edu:Department ;
+    rdfs:label "Кафедра · Робототехніка 1"@uk ;
+    edu:identifier "DEPARTMENT-005"^^xsd:string .
+
+edu:Department a owl:Class ;
+    rdfs:label "Кафедра"@uk .
+
+edu:EducationalProgram a owl:Class ;
+    rdfs:label "Освітня програма"@uk .
+
+edu:AcademicGroup a owl:Class ;
+    rdfs:label "Група"@uk .
+
+edu:ACADEMICGROUP-001 a edu:AcademicGroup ;
+    rdfs:label "Група 001"@uk ;
+    edu:followsProgram edu:EDUCATIONALPROGRAM-001 ;
+    edu:identifier "ACADEMICGROUP-001"^^xsd:string .
+
+edu:ACADEMICGROUP-002 a edu:AcademicGroup ;
+    rdfs:label "Група 002"@uk ;
+    edu:followsProgram edu:EDUCATIONALPROGRAM-002 ;
+    edu:identifier "ACADEMICGROUP-002"^^xsd:string .
+
+edu:ACADEMICGROUP-003 a edu:AcademicGroup ;
+    rdfs:label "Група 003"@uk ;
+    edu:followsProgram edu:EDUCATIONALPROGRAM-003 ;
+    edu:identifier "ACADEMICGROUP-003"^^xsd:string .
+
+edu:ACADEMICGROUP-004 a edu:AcademicGroup ;
+    rdfs:label "Група 004"@uk ;
+    edu:followsProgram edu:EDUCATIONALPROGRAM-004 ;
+    edu:identifier "ACADEMICGROUP-004"^^xsd:string .
+
+edu:ACADEMICGROUP-005 a edu:AcademicGroup ;
+    rdfs:label "Група 005"@uk ;
+    edu:followsProgram edu:EDUCATIONALPROGRAM-005 ;
+    edu:identifier "ACADEMICGROUP-005"^^xsd:string .
+
+edu:ACADEMICGROUP-006 a edu:AcademicGroup ;
+    rdfs:label "Група 006"@uk ;
+    edu:followsProgram edu:EDUCATIONALPROGRAM-001 ;
+    edu:identifier "ACADEMICGROUP-006"^^xsd:string .
+
+edu:ACADEMICGROUP-007 a edu:AcademicGroup ;
+    rdfs:label "Група 007"@uk ;
+    edu:followsProgram edu:EDUCATIONALPROGRAM-002 ;
+    edu:identifier "ACADEMICGROUP-007"^^xsd:string .
+
+edu:ACADEMICGROUP-008 a edu:AcademicGroup ;
+    rdfs:label "Група 008"@uk ;
+    edu:followsProgram edu:EDUCATIONALPROGRAM-003 ;
+    edu:identifier "ACADEMICGROUP-008"^^xsd:string .
+
+edu:Teacher a owl:Class ;
+    rdfs:label "Викладач"@uk ;
+    rdfs:subClassOf edu:Person .
+
+edu:COURSE-030 a edu:Course ;
+    rdfs:label "Дисципліна · Робототехніка 6"@uk ;
+    edu:developsSkill edu:SKILL-030,
+        edu:SKILL-035 ;
+    edu:hasCompetency edu:COMPETENCY-030 ;
+    edu:hasPrerequisite edu:COURSE-025 ;
+    edu:identifier "COURSE-030"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-045,
+        edu:SKILL-050 ;
+    edu:usesResource edu:LEARNINGRESOURCE-030,
+        edu:LEARNINGRESOURCE-070 .
+
+edu:Assessment a owl:Class ;
+    rdfs:label "Оцінювання"@uk .
+
+edu:Competency a owl:Class ;
+    rdfs:label "Компетентність"@uk .
+
+edu:COURSE-039 a edu:Course ;
+    rdfs:label "Дисципліна · Кібербезпека 8"@uk ;
+    edu:developsSkill edu:SKILL-039,
+        edu:SKILL-044 ;
+    edu:hasCompetency edu:COMPETENCY-039 ;
+    edu:hasPrerequisite edu:COURSE-034 ;
+    edu:identifier "COURSE-039"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-054,
+        edu:SKILL-059 ;
+    edu:usesResource edu:LEARNINGRESOURCE-039,
+        edu:LEARNINGRESOURCE-079 .
+
+edu:COURSE-014 a edu:Course ;
+    rdfs:label "Дисципліна · Кібербезпека 3"@uk ;
+    edu:developsSkill edu:SKILL-014,
+        edu:SKILL-019 ;
+    edu:hasCompetency edu:COMPETENCY-014 ;
+    edu:hasPrerequisite edu:COURSE-009 ;
+    edu:identifier "COURSE-014"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-029,
+        edu:SKILL-034 ;
+    edu:usesResource edu:LEARNINGRESOURCE-014,
+        edu:LEARNINGRESOURCE-054 .
+
+edu:COURSE-040 a edu:Course ;
+    rdfs:label "Дисципліна · Робототехніка 8"@uk ;
+    edu:developsSkill edu:SKILL-040,
+        edu:SKILL-045 ;
+    edu:hasCompetency edu:COMPETENCY-040 ;
+    edu:hasPrerequisite edu:COURSE-035 ;
+    edu:identifier "COURSE-040"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-055,
+        edu:SKILL-060 ;
+    edu:usesResource edu:LEARNINGRESOURCE-040,
+        edu:LEARNINGRESOURCE-080 .
+
+edu:COURSE-034 a edu:Course ;
+    rdfs:label "Дисципліна · Кібербезпека 7"@uk ;
+    edu:developsSkill edu:SKILL-034,
+        edu:SKILL-039 ;
+    edu:hasCompetency edu:COMPETENCY-034 ;
+    edu:hasPrerequisite edu:COURSE-029 ;
+    edu:identifier "COURSE-034"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-049,
+        edu:SKILL-054 ;
+    edu:usesResource edu:LEARNINGRESOURCE-034,
+        edu:LEARNINGRESOURCE-074 .
+
+edu:COURSE-035 a edu:Course ;
+    rdfs:label "Дисципліна · Робототехніка 7"@uk ;
+    edu:developsSkill edu:SKILL-035,
+        edu:SKILL-040 ;
+    edu:hasCompetency edu:COMPETENCY-035 ;
+    edu:hasPrerequisite edu:COURSE-030 ;
+    edu:identifier "COURSE-035"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-050,
+        edu:SKILL-055 ;
+    edu:usesResource edu:LEARNINGRESOURCE-035,
+        edu:LEARNINGRESOURCE-075 .
+
+edu:COURSE-010 a edu:Course ;
+    rdfs:label "Дисципліна · Робототехніка 2"@uk ;
+    edu:developsSkill edu:SKILL-010,
+        edu:SKILL-015 ;
+    edu:hasCompetency edu:COMPETENCY-010 ;
+    edu:hasPrerequisite edu:COURSE-005 ;
+    edu:identifier "COURSE-010"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-025,
+        edu:SKILL-030 ;
+    edu:usesResource edu:LEARNINGRESOURCE-010,
+        edu:LEARNINGRESOURCE-050 .
+
+edu:COURSE-015 a edu:Course ;
+    rdfs:label "Дисципліна · Робототехніка 3"@uk ;
+    edu:developsSkill edu:SKILL-015,
+        edu:SKILL-020 ;
+    edu:hasCompetency edu:COMPETENCY-015 ;
+    edu:hasPrerequisite edu:COURSE-010 ;
+    edu:identifier "COURSE-015"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-030,
+        edu:SKILL-035 ;
+    edu:usesResource edu:LEARNINGRESOURCE-015,
+        edu:LEARNINGRESOURCE-055 .
+
+edu:COURSE-024 a edu:Course ;
+    rdfs:label "Дисципліна · Кібербезпека 5"@uk ;
+    edu:developsSkill edu:SKILL-024,
+        edu:SKILL-029 ;
+    edu:hasCompetency edu:COMPETENCY-024 ;
+    edu:hasPrerequisite edu:COURSE-019 ;
+    edu:identifier "COURSE-024"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-039,
+        edu:SKILL-044 ;
+    edu:usesResource edu:LEARNINGRESOURCE-024,
+        edu:LEARNINGRESOURCE-064 .
+
+edu:COURSE-025 a edu:Course ;
+    rdfs:label "Дисципліна · Робототехніка 5"@uk ;
+    edu:developsSkill edu:SKILL-025,
+        edu:SKILL-030 ;
+    edu:hasCompetency edu:COMPETENCY-025 ;
+    edu:hasPrerequisite edu:COURSE-020 ;
+    edu:identifier "COURSE-025"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-040,
+        edu:SKILL-045 ;
+    edu:usesResource edu:LEARNINGRESOURCE-025,
+        edu:LEARNINGRESOURCE-065 .
+
+edu:COURSE-038 a edu:Course ;
+    rdfs:label "Дисципліна · Інженерія ПЗ 8"@uk ;
+    edu:developsSkill edu:SKILL-038,
+        edu:SKILL-043 ;
+    edu:hasCompetency edu:COMPETENCY-038 ;
+    edu:hasPrerequisite edu:COURSE-033 ;
+    edu:identifier "COURSE-038"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-053,
+        edu:SKILL-058 ;
+    edu:usesResource edu:LEARNINGRESOURCE-038,
+        edu:LEARNINGRESOURCE-078 .
+
+edu:COURSE-005 a edu:Course ;
+    rdfs:label "Дисципліна · Робототехніка 1"@uk ;
+    edu:developsSkill edu:SKILL-005,
+        edu:SKILL-010 ;
+    edu:hasCompetency edu:COMPETENCY-005 ;
+    edu:identifier "COURSE-005"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-020,
+        edu:SKILL-025 ;
+    edu:usesResource edu:LEARNINGRESOURCE-005,
+        edu:LEARNINGRESOURCE-045 .
+
+edu:COURSE-019 a edu:Course ;
+    rdfs:label "Дисципліна · Кібербезпека 4"@uk ;
+    edu:developsSkill edu:SKILL-019,
+        edu:SKILL-024 ;
+    edu:hasCompetency edu:COMPETENCY-019 ;
+    edu:hasPrerequisite edu:COURSE-014 ;
+    edu:identifier "COURSE-019"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-034,
+        edu:SKILL-039 ;
+    edu:usesResource edu:LEARNINGRESOURCE-019,
+        edu:LEARNINGRESOURCE-059 .
+
+edu:COURSE-037 a edu:Course ;
+    rdfs:label "Дисципліна · Комп’ютерні мережі 8"@uk ;
+    edu:developsSkill edu:SKILL-037,
+        edu:SKILL-042 ;
+    edu:hasCompetency edu:COMPETENCY-037 ;
+    edu:hasPrerequisite edu:COURSE-032 ;
+    edu:identifier "COURSE-037"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-052,
+        edu:SKILL-057 ;
+    edu:usesResource edu:LEARNINGRESOURCE-037,
+        edu:LEARNINGRESOURCE-077 .
+
+edu:Course a owl:Class ;
+    rdfs:label "Дисципліна"@uk .
+
+edu:COURSE-018 a edu:Course ;
+    rdfs:label "Дисципліна · Інженерія ПЗ 4"@uk ;
+    edu:developsSkill edu:SKILL-018,
+        edu:SKILL-023 ;
+    edu:hasCompetency edu:COMPETENCY-018 ;
+    edu:hasPrerequisite edu:COURSE-013 ;
+    edu:identifier "COURSE-018"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-033,
+        edu:SKILL-038 ;
+    edu:usesResource edu:LEARNINGRESOURCE-018,
+        edu:LEARNINGRESOURCE-058 .
+
+edu:COURSE-012 a edu:Course ;
+    rdfs:label "Дисципліна · Комп’ютерні мережі 3"@uk ;
+    edu:developsSkill edu:SKILL-012,
+        edu:SKILL-017 ;
+    edu:hasCompetency edu:COMPETENCY-012 ;
+    edu:hasPrerequisite edu:COURSE-007 ;
+    edu:identifier "COURSE-012"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-027,
+        edu:SKILL-032 ;
+    edu:usesResource edu:LEARNINGRESOURCE-012,
+        edu:LEARNINGRESOURCE-052 .
+
+edu:COURSE-020 a edu:Course ;
+    rdfs:label "Дисципліна · Робототехніка 4"@uk ;
+    edu:developsSkill edu:SKILL-020,
+        edu:SKILL-025 ;
+    edu:hasCompetency edu:COMPETENCY-020 ;
+    edu:hasPrerequisite edu:COURSE-015 ;
+    edu:identifier "COURSE-020"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-035,
+        edu:SKILL-040 ;
+    edu:usesResource edu:LEARNINGRESOURCE-020,
+        edu:LEARNINGRESOURCE-060 .
+
+edu:COURSE-021 a edu:Course ;
+    rdfs:label "Дисципліна · Аналітика даних 5"@uk ;
+    edu:developsSkill edu:SKILL-021,
+        edu:SKILL-026 ;
+    edu:hasCompetency edu:COMPETENCY-021 ;
+    edu:hasPrerequisite edu:COURSE-016 ;
+    edu:identifier "COURSE-021"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-036,
+        edu:SKILL-041 ;
+    edu:usesResource edu:LEARNINGRESOURCE-021,
+        edu:LEARNINGRESOURCE-061 .
+
+edu:COURSE-003 a edu:Course ;
+    rdfs:label "Дисципліна · Інженерія ПЗ 1"@uk ;
+    edu:developsSkill edu:SKILL-003,
+        edu:SKILL-008 ;
+    edu:hasCompetency edu:COMPETENCY-003 ;
+    edu:identifier "COURSE-003"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-018,
+        edu:SKILL-023 ;
+    edu:usesResource edu:LEARNINGRESOURCE-003,
+        edu:LEARNINGRESOURCE-043 .
+
+edu:COURSE-023 a edu:Course ;
+    rdfs:label "Дисципліна · Інженерія ПЗ 5"@uk ;
+    edu:developsSkill edu:SKILL-023,
+        edu:SKILL-028 ;
+    edu:hasCompetency edu:COMPETENCY-023 ;
+    edu:hasPrerequisite edu:COURSE-018 ;
+    edu:identifier "COURSE-023"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-038,
+        edu:SKILL-043 ;
+    edu:usesResource edu:LEARNINGRESOURCE-023,
+        edu:LEARNINGRESOURCE-063 .
+
+edu:COURSE-027 a edu:Course ;
+    rdfs:label "Дисципліна · Комп’ютерні мережі 6"@uk ;
+    edu:developsSkill edu:SKILL-027,
+        edu:SKILL-032 ;
+    edu:hasCompetency edu:COMPETENCY-027 ;
+    edu:hasPrerequisite edu:COURSE-022 ;
+    edu:identifier "COURSE-027"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-042,
+        edu:SKILL-047 ;
+    edu:usesResource edu:LEARNINGRESOURCE-027,
+        edu:LEARNINGRESOURCE-067 .
+
+edu:COURSE-004 a edu:Course ;
+    rdfs:label "Дисципліна · Кібербезпека 1"@uk ;
+    edu:developsSkill edu:SKILL-004,
+        edu:SKILL-009 ;
+    edu:hasCompetency edu:COMPETENCY-004 ;
+    edu:identifier "COURSE-004"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-019,
+        edu:SKILL-024 ;
+    edu:usesResource edu:LEARNINGRESOURCE-004,
+        edu:LEARNINGRESOURCE-044 .
+
+edu:COURSE-029 a edu:Course ;
+    rdfs:label "Дисципліна · Кібербезпека 6"@uk ;
+    edu:developsSkill edu:SKILL-029,
+        edu:SKILL-034 ;
+    edu:hasCompetency edu:COMPETENCY-029 ;
+    edu:hasPrerequisite edu:COURSE-024 ;
+    edu:identifier "COURSE-029"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-044,
+        edu:SKILL-049 ;
+    edu:usesResource edu:LEARNINGRESOURCE-029,
+        edu:LEARNINGRESOURCE-069 .
+
+edu:COURSE-001 a edu:Course ;
+    rdfs:label "Дисципліна · Аналітика даних 1"@uk ;
+    edu:developsSkill edu:SKILL-001,
+        edu:SKILL-006 ;
+    edu:hasCompetency edu:COMPETENCY-001 ;
+    edu:identifier "COURSE-001"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-016,
+        edu:SKILL-021 ;
+    edu:usesResource edu:LEARNINGRESOURCE-001,
+        edu:LEARNINGRESOURCE-041 .
+
+edu:COURSE-009 a edu:Course ;
+    rdfs:label "Дисципліна · Кібербезпека 2"@uk ;
+    edu:developsSkill edu:SKILL-009,
+        edu:SKILL-014 ;
+    edu:hasCompetency edu:COMPETENCY-009 ;
+    edu:hasPrerequisite edu:COURSE-004 ;
+    edu:identifier "COURSE-009"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-024,
+        edu:SKILL-029 ;
+    edu:usesResource edu:LEARNINGRESOURCE-009,
+        edu:LEARNINGRESOURCE-049 .
+
+edu:COURSE-031 a edu:Course ;
+    rdfs:label "Дисципліна · Аналітика даних 7"@uk ;
+    edu:developsSkill edu:SKILL-031,
+        edu:SKILL-036 ;
+    edu:hasCompetency edu:COMPETENCY-031 ;
+    edu:hasPrerequisite edu:COURSE-026 ;
+    edu:identifier "COURSE-031"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-046,
+        edu:SKILL-051 ;
+    edu:usesResource edu:LEARNINGRESOURCE-031,
+        edu:LEARNINGRESOURCE-071 .
+
+edu:COURSE-008 a edu:Course ;
+    rdfs:label "Дисципліна · Інженерія ПЗ 2"@uk ;
+    edu:developsSkill edu:SKILL-008,
+        edu:SKILL-013 ;
+    edu:hasCompetency edu:COMPETENCY-008 ;
+    edu:hasPrerequisite edu:COURSE-003 ;
+    edu:identifier "COURSE-008"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-023,
+        edu:SKILL-028 ;
+    edu:usesResource edu:LEARNINGRESOURCE-008,
+        edu:LEARNINGRESOURCE-048 .
+
+edu:COURSE-011 a edu:Course ;
+    rdfs:label "Дисципліна · Аналітика даних 3"@uk ;
+    edu:developsSkill edu:SKILL-011,
+        edu:SKILL-016 ;
+    edu:hasCompetency edu:COMPETENCY-011 ;
+    edu:hasPrerequisite edu:COURSE-006 ;
+    edu:identifier "COURSE-011"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-026,
+        edu:SKILL-031 ;
+    edu:usesResource edu:LEARNINGRESOURCE-011,
+        edu:LEARNINGRESOURCE-051 .
+
+edu:COURSE-032 a edu:Course ;
+    rdfs:label "Дисципліна · Комп’ютерні мережі 7"@uk ;
+    edu:developsSkill edu:SKILL-032,
+        edu:SKILL-037 ;
+    edu:hasCompetency edu:COMPETENCY-032 ;
+    edu:hasPrerequisite edu:COURSE-027 ;
+    edu:identifier "COURSE-032"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-047,
+        edu:SKILL-052 ;
+    edu:usesResource edu:LEARNINGRESOURCE-032,
+        edu:LEARNINGRESOURCE-072 .
+
+edu:Skill a owl:Class ;
+    rdfs:label "Навичка"@uk .
+
+edu:COURSE-002 a edu:Course ;
+    rdfs:label "Дисципліна · Комп’ютерні мережі 1"@uk ;
+    edu:developsSkill edu:SKILL-002,
+        edu:SKILL-007 ;
+    edu:hasCompetency edu:COMPETENCY-002 ;
+    edu:identifier "COURSE-002"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-017,
+        edu:SKILL-022 ;
+    edu:usesResource edu:LEARNINGRESOURCE-002,
+        edu:LEARNINGRESOURCE-042 .
+
+edu:COURSE-026 a edu:Course ;
+    rdfs:label "Дисципліна · Аналітика даних 6"@uk ;
+    edu:developsSkill edu:SKILL-026,
+        edu:SKILL-031 ;
+    edu:hasCompetency edu:COMPETENCY-026 ;
+    edu:hasPrerequisite edu:COURSE-021 ;
+    edu:identifier "COURSE-026"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-041,
+        edu:SKILL-046 ;
+    edu:usesResource edu:LEARNINGRESOURCE-026,
+        edu:LEARNINGRESOURCE-066 .
+
+edu:COURSE-036 a edu:Course ;
+    rdfs:label "Дисципліна · Аналітика даних 8"@uk ;
+    edu:developsSkill edu:SKILL-036,
+        edu:SKILL-041 ;
+    edu:hasCompetency edu:COMPETENCY-036 ;
+    edu:hasPrerequisite edu:COURSE-031 ;
+    edu:identifier "COURSE-036"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-051,
+        edu:SKILL-056 ;
+    edu:usesResource edu:LEARNINGRESOURCE-036,
+        edu:LEARNINGRESOURCE-076 .
+
+edu:COURSE-022 a edu:Course ;
+    rdfs:label "Дисципліна · Комп’ютерні мережі 5"@uk ;
+    edu:developsSkill edu:SKILL-022,
+        edu:SKILL-027 ;
+    edu:hasCompetency edu:COMPETENCY-022 ;
+    edu:hasPrerequisite edu:COURSE-017 ;
+    edu:identifier "COURSE-022"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-037,
+        edu:SKILL-042 ;
+    edu:usesResource edu:LEARNINGRESOURCE-022,
+        edu:LEARNINGRESOURCE-062 .
+
+edu:COURSE-017 a edu:Course ;
+    rdfs:label "Дисципліна · Комп’ютерні мережі 4"@uk ;
+    edu:developsSkill edu:SKILL-017,
+        edu:SKILL-022 ;
+    edu:hasCompetency edu:COMPETENCY-017 ;
+    edu:hasPrerequisite edu:COURSE-012 ;
+    edu:identifier "COURSE-017"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-032,
+        edu:SKILL-037 ;
+    edu:usesResource edu:LEARNINGRESOURCE-017,
+        edu:LEARNINGRESOURCE-057 .
+
+edu:COURSE-007 a edu:Course ;
+    rdfs:label "Дисципліна · Комп’ютерні мережі 2"@uk ;
+    edu:developsSkill edu:SKILL-007,
+        edu:SKILL-012 ;
+    edu:hasCompetency edu:COMPETENCY-007 ;
+    edu:hasPrerequisite edu:COURSE-002 ;
+    edu:identifier "COURSE-007"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-022,
+        edu:SKILL-027 ;
+    edu:usesResource edu:LEARNINGRESOURCE-007,
+        edu:LEARNINGRESOURCE-047 .
+
+edu:COURSE-013 a edu:Course ;
+    rdfs:label "Дисципліна · Інженерія ПЗ 3"@uk ;
+    edu:developsSkill edu:SKILL-013,
+        edu:SKILL-018 ;
+    edu:hasCompetency edu:COMPETENCY-013 ;
+    edu:hasPrerequisite edu:COURSE-008 ;
+    edu:identifier "COURSE-013"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-028,
+        edu:SKILL-033 ;
+    edu:usesResource edu:LEARNINGRESOURCE-013,
+        edu:LEARNINGRESOURCE-053 .
+
+edu:COURSE-016 a edu:Course ;
+    rdfs:label "Дисципліна · Аналітика даних 4"@uk ;
+    edu:developsSkill edu:SKILL-016,
+        edu:SKILL-021 ;
+    edu:hasCompetency edu:COMPETENCY-016 ;
+    edu:hasPrerequisite edu:COURSE-011 ;
+    edu:identifier "COURSE-016"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-031,
+        edu:SKILL-036 ;
+    edu:usesResource edu:LEARNINGRESOURCE-016,
+        edu:LEARNINGRESOURCE-056 .
+
+edu:COURSE-028 a edu:Course ;
+    rdfs:label "Дисципліна · Інженерія ПЗ 6"@uk ;
+    edu:developsSkill edu:SKILL-028,
+        edu:SKILL-033 ;
+    edu:hasCompetency edu:COMPETENCY-028 ;
+    edu:hasPrerequisite edu:COURSE-023 ;
+    edu:identifier "COURSE-028"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-043,
+        edu:SKILL-048 ;
+    edu:usesResource edu:LEARNINGRESOURCE-028,
+        edu:LEARNINGRESOURCE-068 .
+
+edu:COURSE-006 a edu:Course ;
+    rdfs:label "Дисципліна · Аналітика даних 2"@uk ;
+    edu:developsSkill edu:SKILL-006,
+        edu:SKILL-011 ;
+    edu:hasCompetency edu:COMPETENCY-006 ;
+    edu:hasPrerequisite edu:COURSE-001 ;
+    edu:identifier "COURSE-006"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-021,
+        edu:SKILL-026 ;
+    edu:usesResource edu:LEARNINGRESOURCE-006,
+        edu:LEARNINGRESOURCE-046 .
+
+edu:COURSE-033 a edu:Course ;
+    rdfs:label "Дисципліна · Інженерія ПЗ 7"@uk ;
+    edu:developsSkill edu:SKILL-033,
+        edu:SKILL-038 ;
+    edu:hasCompetency edu:COMPETENCY-033 ;
+    edu:hasPrerequisite edu:COURSE-028 ;
+    edu:identifier "COURSE-033"^^xsd:string ;
+    edu:requiresSkill edu:SKILL-048,
+        edu:SKILL-053 ;
+    edu:usesResource edu:LEARNINGRESOURCE-033,
+        edu:LEARNINGRESOURCE-073 .
+
+edu:LearningResource a owl:Class ;
+    rdfs:label "Ресурс"@uk .
+
+edu:Project a owl:Class ;
+    rdfs:label "Проєкт"@uk .
+
+edu:UNIVERSITY-001 a edu:University ;
+    rdfs:label "Університет 001"@uk ;
+    edu:identifier "UNIVERSITY-001"^^xsd:string .
+
+edu:Student a owl:Class ;
+    rdfs:label "Студент"@uk ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty edu:belongsToGroup ;
+            owl:someValuesFrom edu:AcademicGroup ],
+        edu:Person .
+

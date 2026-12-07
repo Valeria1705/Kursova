@@ -1,0 +1,330 @@
+[
+  {
+    "id": "learningresource_001",
+    "label": " Ресурс · Аналітика даних 1 "
+  },
+  {
+    "id": "LEARNINGRESOURCE-002",
+    "label": "Ресурс · Комп’ютерні мережі 1"
+  },
+  {
+    "id": "LEARNINGRESOURCE-003",
+    "label": "Ресурс · Інженерія ПЗ 1"
+  },
+  {
+    "id": "LEARNINGRESOURCE-004",
+    "label": "Ресурс · Кібербезпека 1"
+  },
+  {
+    "id": "LEARNINGRESOURCE-005",
+    "label": "Ресурс · Робототехніка 1"
+  },
+  {
+    "id": "LEARNINGRESOURCE-006",
+    "label": "Ресурс · Аналітика даних 2"
+  },
+  {
+    "id": "LEARNINGRESOURCE-007",
+    "label": "Ресурс · Комп’ютерні мережі 2"
+  },
+  {
+    "id": "LEARNINGRESOURCE-008",
+    "label": "Ресурс · Інженерія ПЗ 2"
+  },
+  {
+    "id": "LEARNINGRESOURCE-009",
+    "label": "Ресурс · Кібербезпека 2"
+  },
+  {
+    "id": "LEARNINGRESOURCE-010",
+    "label": "Ресурс · Робототехніка 2"
+  },
+  {
+    "id": "LEARNINGRESOURCE-011",
+    "label": "Ресурс · Аналітика даних 3"
+  },
+  {
+    "id": "LEARNINGRESOURCE-012",
+    "label": "Ресурс · Комп’ютерні мережі 3"
+  },
+  {
+    "id": "LEARNINGRESOURCE-013",
+    "label": "Ресурс · Інженерія ПЗ 3"
+  },
+  {
+    "id": "LEARNINGRESOURCE-014",
+    "label": "Ресурс · Кібербезпека 3"
+  },
+  {
+    "id": "LEARNINGRESOURCE-015",
+    "label": "Ресурс · Робототехніка 3"
+  },
+  {
+    "id": "LEARNINGRESOURCE-016",
+    "label": "Ресурс · Аналітика даних 4"
+  },
+  {
+    "id": "LEARNINGRESOURCE-017",
+    "label": "Ресурс · Комп’ютерні мережі 4"
+  },
+  {
+    "id": "LEARNINGRESOURCE-018",
+    "label": "Ресурс · Інженерія ПЗ 4"
+  },
+  {
+    "id": "LEARNINGRESOURCE-019",
+    "label": "Ресурс · Кібербезпека 4"
+  },
+  {
+    "id": "LEARNINGRESOURCE-020",
+    "label": "Ресурс · Робототехніка 4"
+  },
+  {
+    "id": "LEARNINGRESOURCE-021",
+    "label": "Ресурс · Аналітика даних 5"
+  },
+  {
+    "id": "LEARNINGRESOURCE-022",
+    "label": "Ресурс · Комп’ютерні мережі 5"
+  },
+  {
+    "id": "LEARNINGRESOURCE-023",
+    "label": "Ресурс · Інженерія ПЗ 5"
+  },
+  {
+    "id": "LEARNINGRESOURCE-024",
+    "label": "Ресурс · Кібербезпека 5"
+  },
+  {
+    "id": "LEARNINGRESOURCE-025",
+    "label": "Ресурс · Робототехніка 5"
+  },
+  {
+    "id": "LEARNINGRESOURCE-026",
+    "label": "Ресурс · Аналітика даних 6"
+  },
+  {
+    "id": "LEARNINGRESOURCE-027",
+    "label": "Ресурс · Комп’ютерні мережі 6"
+  },
+  {
+    "id": "LEARNINGRESOURCE-028",
+    "label": "Ресурс · Інженерія ПЗ 6"
+  },
+  {
+    "id": "LEARNINGRESOURCE-029",
+    "label": "Ресурс · Кібербезпека 6"
+  },
+  {
+    "id": "LEARNINGRESOURCE-030",
+    "label": "Ресурс · Робототехніка 6"
+  },
+  {
+    "id": "LEARNINGRESOURCE-031",
+    "label": "Ресурс · Аналітика даних 7"
+  },
+  {
+    "id": "LEARNINGRESOURCE-032",
+    "label": "Ресурс · Комп’ютерні мережі 7"
+  },
+  {
+    "id": "LEARNINGRESOURCE-033",
+    "label": "Ресурс · Інженерія ПЗ 7"
+  },
+  {
+    "id": "LEARNINGRESOURCE-034",
+    "label": "Ресурс · Кібербезпека 7"
+  },
+  {
+    "id": "LEARNINGRESOURCE-035",
+    "label": "Ресурс · Робототехніка 7"
+  },
+  {
+    "id": "LEARNINGRESOURCE-036",
+    "label": "Ресурс · Аналітика даних 8"
+  },
+  {
+    "id": "LEARNINGRESOURCE-037",
+    "label": "Ресурс · Комп’ютерні мережі 8"
+  },
+  {
+    "id": "LEARNINGRESOURCE-038",
+    "label": "Ресурс · Інженерія ПЗ 8"
+  },
+  {
+    "id": "LEARNINGRESOURCE-039",
+    "label": "Ресурс · Кібербезпека 8"
+  },
+  {
+    "id": "LEARNINGRESOURCE-040",
+    "label": "Ресурс · Робототехніка 8"
+  },
+  {
+    "id": "LEARNINGRESOURCE-041",
+    "label": "Ресурс · Аналітика даних 9"
+  },
+  {
+    "id": "LEARNINGRESOURCE-042",
+    "label": "Ресурс · Комп’ютерні мережі 9"
+  },
+  {
+    "id": "LEARNINGRESOURCE-043",
+    "label": "Ресурс · Інженерія ПЗ 9"
+  },
+  {
+    "id": "LEARNINGRESOURCE-044",
+    "label": "Ресурс · Кібербезпека 9"
+  },
+  {
+    "id": "LEARNINGRESOURCE-045",
+    "label": "Ресурс · Робототехніка 9"
+  },
+  {
+    "id": "LEARNINGRESOURCE-046",
+    "label": "Ресурс · Аналітика даних 10"
+  },
+  {
+    "id": "LEARNINGRESOURCE-047",
+    "label": "Ресурс · Комп’ютерні мережі 10"
+  },
+  {
+    "id": "LEARNINGRESOURCE-048",
+    "label": "Ресурс · Інженерія ПЗ 10"
+  },
+  {
+    "id": "LEARNINGRESOURCE-049",
+    "label": "Ресурс · Кібербезпека 10"
+  },
+  {
+    "id": "LEARNINGRESOURCE-050",
+    "label": "Ресурс · Робототехніка 10"
+  },
+  {
+    "id": "LEARNINGRESOURCE-051",
+    "label": "Ресурс · Аналітика даних 11"
+  },
+  {
+    "id": "LEARNINGRESOURCE-052",
+    "label": "Ресурс · Комп’ютерні мережі 11"
+  },
+  {
+    "id": "LEARNINGRESOURCE-053",
+    "label": "Ресурс · Інженерія ПЗ 11"
+  },
+  {
+    "id": "LEARNINGRESOURCE-054",
+    "label": "Ресурс · Кібербезпека 11"
+  },
+  {
+    "id": "LEARNINGRESOURCE-055",
+    "label": "Ресурс · Робототехніка 11"
+  },
+  {
+    "id": "LEARNINGRESOURCE-056",
+    "label": "Ресурс · Аналітика даних 12"
+  },
+  {
+    "id": "LEARNINGRESOURCE-057",
+    "label": "Ресурс · Комп’ютерні мережі 12"
+  },
+  {
+    "id": "LEARNINGRESOURCE-058",
+    "label": "Ресурс · Інженерія ПЗ 12"
+  },
+  {
+    "id": "LEARNINGRESOURCE-059",
+    "label": "Ресурс · Кібербезпека 12"
+  },
+  {
+    "id": "LEARNINGRESOURCE-060",
+    "label": "Ресурс · Робототехніка 12"
+  },
+  {
+    "id": "LEARNINGRESOURCE-061",
+    "label": "Ресурс · Аналітика даних 13"
+  },
+  {
+    "id": "LEARNINGRESOURCE-062",
+    "label": "Ресурс · Комп’ютерні мережі 13"
+  },
+  {
+    "id": "LEARNINGRESOURCE-063",
+    "label": "Ресурс · Інженерія ПЗ 13"
+  },
+  {
+    "id": "LEARNINGRESOURCE-064",
+    "label": "Ресурс · Кібербезпека 13"
+  },
+  {
+    "id": "LEARNINGRESOURCE-065",
+    "label": "Ресурс · Робототехніка 13"
+  },
+  {
+    "id": "LEARNINGRESOURCE-066",
+    "label": "Ресурс · Аналітика даних 14"
+  },
+  {
+    "id": "LEARNINGRESOURCE-067",
+    "label": "Ресурс · Комп’ютерні мережі 14"
+  },
+  {
+    "id": "LEARNINGRESOURCE-068",
+    "label": "Ресурс · Інженерія ПЗ 14"
+  },
+  {
+    "id": "LEARNINGRESOURCE-069",
+    "label": "Ресурс · Кібербезпека 14"
+  },
+  {
+    "id": "LEARNINGRESOURCE-070",
+    "label": "Ресурс · Робототехніка 14"
+  },
+  {
+    "id": "LEARNINGRESOURCE-071",
+    "label": "Ресурс · Аналітика даних 15"
+  },
+  {
+    "id": "LEARNINGRESOURCE-072",
+    "label": "Ресурс · Комп’ютерні мережі 15"
+  },
+  {
+    "id": "LEARNINGRESOURCE-073",
+    "label": "Ресурс · Інженерія ПЗ 15"
+  },
+  {
+    "id": "LEARNINGRESOURCE-074",
+    "label": "Ресурс · Кібербезпека 15"
+  },
+  {
+    "id": "LEARNINGRESOURCE-075",
+    "label": "Ресурс · Робототехніка 15"
+  },
+  {
+    "id": "LEARNINGRESOURCE-076",
+    "label": "Ресурс · Аналітика даних 16"
+  },
+  {
+    "id": "LEARNINGRESOURCE-077",
+    "label": "Ресурс · Комп’ютерні мережі 16"
+  },
+  {
+    "id": "LEARNINGRESOURCE-078",
+    "label": "Ресурс · Інженерія ПЗ 16"
+  },
+  {
+    "id": "LEARNINGRESOURCE-079",
+    "label": "Ресурс · Кібербезпека 16"
+  },
+  {
+    "id": "LEARNINGRESOURCE-080",
+    "label": "Ресурс · Робототехніка 16"
+  },
+  {
+    "id": "LEARNINGRESOURCE-080",
+    "label": "Ресурс · Робототехніка 16"
+  },
+  {
+    "id": "",
+    "label": "Без коду"
+  }
+]

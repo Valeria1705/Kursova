@@ -1,0 +1,13 @@
+{
+  "imports": [
+    "students.csv",
+    "skills.json"
+  ],
+  "idempotent": true,
+  "registry": "1",
+  "browser_http_errors": [
+    "HTTP 500: http://127.0.0.1:5000/ajax-api/3.0/mlflow/assistant/config",
+    "HTTP 404: http://127.0.0.1:5000/ajax-api/2.0/mlflow/users/current",
+    "HTTP 404: http://127.0.0.1:5000/ajax-api/2.0/mlflow/users/current"
+  ]
+}
